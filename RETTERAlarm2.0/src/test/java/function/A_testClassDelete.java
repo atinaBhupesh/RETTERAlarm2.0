@@ -101,26 +101,26 @@ public class A_testClassDelete extends b_baseClass {
 	
 	@Test
 	public void deleteFiles() throws Throwable {
-		Reporter.log(" ", true);
+		
 		
 		Reporter.log("The process of delete Files has started.", true);
 		fs.commanForDocumentation(driver);
 		fs.deleteFiles(driver);
-		Reporter.log(GREEN+GREEN+"The process of delete Files is complete.", true);
+		Reporter.log("The process of delete Files is complete.", true);
 
-		Reporter.log(" ", true);
+		
 	}
 	
 	@Test
 	public void deleteAttribute() throws Throwable {
-		Reporter.log(" ", true);
+		
 		
 		Reporter.log("The process of delete  Attribute has started.", true);
 		attri.commonAttribute( driver);
 		attri.deleteAttribute( driver );
-		Reporter.log(GREEN+GREEN+"The process of delete Attribute is complete.", true);
+		Reporter.log("The process of delete Attribute is complete.", true);
 
-		Reporter.log(" ", true);
+		
 	}
 	
 	
@@ -129,12 +129,12 @@ public class A_testClassDelete extends b_baseClass {
 	public void cloesedAlarmFromMonitor() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of closing the alarm has started.", true);
 		mlogin.cloesedAlarmFromMonitor (  driver,  branchName,  St01M1);
 
-		Reporter.log(GREEN + GREEN + "The process of closing the alarm is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of closing the alarm is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -144,12 +144,12 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteCheckList() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the Check list has started.", true);
 		checkL.deleteCheckList( driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting the Check list is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the Check list is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -159,12 +159,12 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteAvailabilityRequestFromHistory() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the Availability Request from History has started.", true);
 		arequest.deleteAvailabilityRequestFromHistory( driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting the Availability Request from History is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the Availability Request from History is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -174,12 +174,12 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteAvailabilityRequestFromList() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the Availability Request from List has started.", true);
 		arequest.deleteAvailabilityRequestFromList( driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting the Availability Request from List is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the Availability Request from List is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -189,12 +189,12 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteMonitorUsers() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting monitors has started.", true);
 		mo.deleteMonitorUsers( driver,  branchName);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting monitors is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting monitors is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -203,13 +203,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deactiveAllActiveAlarms() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deactivating all active alarms has started.", true);
 		ma.commonForManualAlarm(driver,  deptN,  branchName);
 		ma.deactiveAllActiveAlarms(driver);
 		Reporter.log("The process of deactivating all active alarms is complete.", true);
 
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -223,13 +223,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteStaions() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting stations has started.", true);
 		stn.commonForStation(driver, branchName);
 		stn.deleteStaions(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting stations is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting stations is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -245,13 +245,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteVehicleUsers() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting vehicle users has started.", true);
 		users.commonForVehicleUser(driver, branchName);
 		users.deleteVehicleUsers(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting vehicle users is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting vehicle users is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -260,13 +260,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteUsers() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting users has started.", true);
 		users.commonForUser(driver, branchName);
 		users.deleteUsers(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting users is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting users is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -275,13 +275,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteChatGroups() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting chat groups has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.deleteChatGroups(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting chat groups is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting chat groups is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -290,14 +290,14 @@ public class A_testClassDelete extends b_baseClass {
 	public void deletedeleteEventCatogery() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the event category has started.", true);
 		ce.common_calendar(driver, branchName);
 		ce.deleteEventCatogery(driver, SearhWordForDelete);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting the event category is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the event category is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -306,15 +306,15 @@ public class A_testClassDelete extends b_baseClass {
 	public void delete_infoEvent() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting information or events has started.", true);
 
 		info.common_information(driver, branchName);
 		info.delete_infoEvent(driver, SearhWordForDelete);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting information or events is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting information or events is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -323,14 +323,14 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteAlarmEscalation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting Alarm Escalation has started.", true);
 		ae.alarmEscaltionComman(driver, branchName);
 		ae.deleteAlarmEscalation(driver, SearhWordForDelete);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting Alarm Escalation is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting Alarm Escalation is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -339,14 +339,14 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteAlarmTemplate() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the alarm template has started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.deleteAlarmTemplate(driver, SearhWordForDeleteTemplate);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting the alarm template is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the alarm template is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -355,13 +355,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteCalendarEventAll() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting all calendar events has started.", true);
 		ce.common_calendar(driver, branchName);
 		ce.deleteCalendarEventAll(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting all calendar events is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting all calendar events is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -370,13 +370,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteCalendarEvent() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the calendar event has started.", true);
 		ce.common_calendar(driver, branchName);
 		ce.deleteCalendarEvent(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting the calendar event is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the calendar event is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -385,14 +385,14 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteAlarmLoop() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the alarm loop has started.", true);
 		al.commonAlarmLoop(driver, branchName);
 		al.deleteAlarmLoop(driver, SearhWordForDelete);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting the alarm loop is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the alarm loop is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -401,14 +401,14 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting the alarm resource has started.", true);
 		ar.commonResource(driver, branchName);
 		ar.deleteResource(driver, SearhWordForDelete);
 
 //		ma.backToOld();
-		Reporter.log(GREEN + GREEN + "The process of deleting the alarm resource is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting the alarm resource is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -419,15 +419,15 @@ public class A_testClassDelete extends b_baseClass {
 	public void deactiveBgTestActiveAlarmsFromPlaningList() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deactivating Test alarms has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.deactiveBgTestActiveAlarmsFromPlaningList ( driver);
 
 //		ma.backToOld();
 
-		Reporter.log(GREEN + GREEN + "The process of deactivating Test alarms is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deactivating Test alarms is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -436,15 +436,15 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteTestAlarmFromPlaningList() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting Test alarms has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.deleteTestAlarmFromPlaningList(driver);
 
 //		ma.backToOld();
 
-		Reporter.log(GREEN + GREEN + "The process of deleting Test alarms is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting Test alarms is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -453,13 +453,13 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteBhupeshTestAlarmFromAlarmList() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting monthly test alarms has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 			ma.deleteBhupeshTestAlarmFromAlarmList(driver);
 
-		Reporter.log(GREEN + GREEN + "The process of deleting monthly test alarms is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting monthly test alarms is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -469,15 +469,15 @@ public class A_testClassDelete extends b_baseClass {
 	public void deleteManualAlarm() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of deleting alarms has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.deleteManualAlarm(driver, SearhWordForDelete);
 
 //		ma.backToOld();
 
-		Reporter.log(GREEN + GREEN + "The process of deleting alarms is complete.", true);
-		Reporter.log(" ", true);
+		Reporter.log( "The process of deleting alarms is complete.", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -486,18 +486,23 @@ public class A_testClassDelete extends b_baseClass {
 	public void backToHomePage2(ITestResult result) throws Throwable {
 		
 		if (result.getStatus() == ITestResult.FAILURE) {
-			takeScreenshot(driver, gTodaysDate + "_" + gtimeHHMMSS + "_" + result.getName());
-			System.out.println(RED + RED + "Test Failed");
 
+		    System.out.println(RED+RED + "TEST FAILED: " + result.getName());
+
+		} else if (result.getStatus() == ITestResult.SUCCESS) {
+
+		    System.out.println(GREEN+GREEN + "TEST PASSED: " + result.getName());
+
+		} else if (result.getStatus() == ITestResult.SKIP) {
+
+		    System.out.println(RED+"TEST SKIPPED: " + result.getName());
 		}
 
-		System.out.println(">>>" + result.getName());
-		System.out.println();
-		
-		
-		Thread.sleep(4000);
-
 		hp.backToHomePage(driver, branchName);
+		
+		Thread.sleep(2000);
+		Reporter.log(" ", true);
+
 	}
 
 	@AfterClass
@@ -505,7 +510,7 @@ public class A_testClassDelete extends b_baseClass {
 
 		lp.logOut(driver);
 		Reporter.log("Logout sucessfully.", true);
-		Reporter.log(" ", true);
+		
 
 	}
 
@@ -519,7 +524,7 @@ public class A_testClassDelete extends b_baseClass {
 	public void AfterSute() {
 		driver.quit();
 		Reporter.log("Browser close sucessfully.", true);
-		Reporter.log(" ", true);
+		
 		Reporter.log("Good to see you again.", true);
 
 		long endTime = System.currentTimeMillis();

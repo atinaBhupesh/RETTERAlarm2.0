@@ -8,10 +8,8 @@
 			<methods>
 
 				
-				<include name="sendMessageToChatGroupCreatedByAttribute" />
-				<include name="sendMessageToChatGroupCreatedByResource" />
-				<include name="sendMessageToChatGroupCreatedByAlarmLoop" />
-				<include name="sendMessageToChatGroupCreatedByFireFighter" />
+				
+				<include name="checkAlarmDisplayedOnMonitors" />
 
 					
 			</methods>

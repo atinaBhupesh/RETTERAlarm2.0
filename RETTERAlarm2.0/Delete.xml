@@ -10,7 +10,7 @@
 			
 			
 		
-				<include name="deleteFiles" />
+				<include name="deleteAttribute" />
 		
 		
 			

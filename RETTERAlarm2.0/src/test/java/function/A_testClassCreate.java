@@ -209,37 +209,38 @@ public class A_testClassCreate extends b_baseClass {
 //		hp.backToHomePage(driver, branchName);
 
 		getDetailsFromFiles();
+		
 
 	}
 
 	@Test
 	public void updateAttribute() throws Throwable {
-		Reporter.log(" ", true);
+		
 
 		Reporter.log("The process of updating  Attribute has started.", true);
 		attri.commonAttribute(driver);
 		attri.updateAttribute(driver, newAttribute);
 		Reporter.log("The process of updating Attribute is complete.", true);
 
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addNewAttribute() throws Throwable {
-		Reporter.log(" ", true);
+		
 
 		Reporter.log("The process of adding new Attribute has started.", true);
 		attri.commonAttribute(driver);
 		attri.addNewAttribute(driver, filePath, deptN, todaysDateG, timeHHMMSS);
 		Reporter.log("The process of adding new Attribute is complete.", true);
 
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void verifedDetailsOfAlarmBewtenWebAndMonitor() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of verifing alarm details with monitor has started.", true);
 
 		mlogin.verifedDetailsOfAlarmBewtenWebAndMonitor(driver, branchName, St01M1, filePath, activeAlarmTitleText,
@@ -248,26 +249,27 @@ public class A_testClassCreate extends b_baseClass {
 				activeAlarmAnnotationText);
 
 		Reporter.log("The process of verifing alarm details with monitor is complete.", true);
-		Reporter.log(" ", true);
+		
 
 	}
 
 	@Test
 	public void getAlarmDetailsFromWeb() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of get details of active alarm has started.", true);
 
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.getAlarmDetailsFromWeb(driver, filePath);
 
 		Reporter.log("The process of get details of active alarm has started. is complete.", true);
-		Reporter.log(" ", true);
+		
 
 	}
 
 	@Test
 	public void checkAlarmDisplayedOnMonitors() throws Throwable {
+		System.out.println("The process of verifing alarms on monitor login has started.");
 
 		List<String> createdAlarmTitles = Arrays.asList(BGCAv1MS, BGNEWApiMSHP, BGNewAPiAlarmUpdated,
 				BGNEWApiEmailtoSt01fromSt02, BGNEWAPIVehicleuser, BGCNewAPist01esc, BGNewApiEsc02to01LP,
@@ -283,7 +285,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mlogin.checkAlarmDisplayedOnMonitors(driver, branchName, St01M1, createdAlarmTitles);
 
-		Reporter.log("The process of monitor login is complete.", true);
+		System.out.println("The process of verifing alarms on monitor login is complete.");
 
 	}
 
@@ -293,50 +295,50 @@ public class A_testClassCreate extends b_baseClass {
 				testAlarm_recursiv_weekly_users, testAlarm_Recursive_Monthly_DayWise_Attribute,
 				testAlarm_Recursive_Monthly_DateyWise_Attribute);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of verifying all test alarms created after cron run has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.verifyAllAlarmsCretaed(driver, todaysDate, todaysDate1, alarms, filePath);
 
 		Reporter.log("The process of verifying all test alarms created after cron run is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void createAlarmChecklists() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating the Alarm check list has started.", true);
 
 		checkL.commanCheckList(driver, branchName, deptN, st01N, "AlarmChecklists", timeHHMMSSG);
 
 		Reporter.log("The process of creating the Alarm check list is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void createNormalCheckList() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating the Normal check list has started.", true);
 
 		checkL.commanCheckList(driver, branchName, deptN, st01N, "NormalChecklists", timeHHMMSSG);
 
 		Reporter.log("The process of creating the Normal check list is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void createInformationWithEmailSms() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating information with email and SMS has started.", true);
 		info.common_information(driver, branchName);
 		info.createInformationWithEmailSms(driver, st01N, todaysDate, timeHHMMSS, st01RCallSms, branchName);
 
 		Reporter.log("The process of creating information with email and SMS is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -359,7 +361,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter11MinHHG = tc.timeAfter11MinHHG;
 		timeAfter11MinMMG = tc.timeAfter11MinMMG;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating availability request for multiple days has started.", true);
 
 		arequest.createAvailabilityRequest(driver, branchName, "MultipleDays", todaysDateG, timeHHMMSSG, deptN,
@@ -369,7 +371,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		Reporter.log("The process of creating availability request for multiple days is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -392,7 +394,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter11MinHHG = tc.timeAfter11MinHHG;
 		timeAfter11MinMMG = tc.timeAfter11MinMMG;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating availability request for recursive schedule has started.", true);
 
 		arequest.createAvailabilityRequest(driver, branchName, "Recursive", todaysDateG, timeHHMMSSG, deptN,
@@ -402,7 +404,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		Reporter.log("The process of creating availability request for recursive schedule is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -424,7 +426,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter9MinMMG = tc.timeAfter9MinMMG;
 		timeAfter11MinHHG = tc.timeAfter11MinHHG;
 		timeAfter11MinMMG = tc.timeAfter11MinMMG;
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating availability request for one-time scheduled has started.", true);
 
 		arequest.createAvailabilityRequest(driver, branchName, "OneTime>Schedule", todaysDateG, timeHHMMSSG, deptN,
@@ -434,7 +436,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		Reporter.log("The process of creating availability request for one-time scheduled is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -457,7 +459,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter11MinHHG = tc.timeAfter11MinHHG;
 		timeAfter11MinMMG = tc.timeAfter11MinMMG;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating availability request for one-time immediate has started.", true);
 
 		arequest.createAvailabilityRequest(driver, branchName, "OneTime>Immediate", todaysDateG, timeHHMMSSG, deptN,
@@ -467,7 +469,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		Reporter.log("The process of creating availability request for one-time immediate is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -490,7 +492,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter11MinHHG = tc.timeAfter11MinHHG;
 		timeAfter11MinMMG = tc.timeAfter11MinMMG;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating availability request for one-time immediate with call, SMS, and email has started.",
 				true);
@@ -503,7 +505,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating availability request for one-time immediate with call, SMS, and email is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -515,7 +517,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of verifying availability request created after cron execution has started.", true);
 		arequest.verifyAvailabilityRequestCreatedAfterCronExecution(driver, todaysDateG, availabilityRequests);
 
@@ -523,54 +525,54 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process of verifying availability request created after cron execution is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addNewFile() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding a new file has started.", true);
 
 		fs.commanForDocumentation(driver);
 		fs.addNewFile(driver, branchName, deptN, st01N, timeHHMMSS, infoDocx5MbFile, infoPdf5MbFile);
 
 		Reporter.log("The process of adding a new file is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void editOverviewMonitor() throws Throwable {
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of editing the new overview monitor has started.", true);
 
 		mo.editOverviewMonitor(driver, branchName, newOverviewMonitorName, timeHHMMSS);
 
 		Reporter.log("The process of editing the new overview monitor is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addOverviewMonitor() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding the new overview monitor has started.", true);
 
 		mo.addOverviewMonitor(driver, branchName, deptN, timeHHMMSS, filePath);
 
 		Reporter.log("The process of adding the new overview monitor is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void editStationMonitor() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of editing the new station monitor has started.", true);
 
 		mo.editStationMonitor(driver, branchName, newStationMonitorName, newStationName, timeHHMMSS);
 
 		Reporter.log("The process of editing the new station monitor is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -581,58 +583,58 @@ public class A_testClassCreate extends b_baseClass {
 		);
 		System.out.println(ApiAlarm14);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of verifying all API alarms created has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 
 		ma.verifyAllAlarmsCretaed(driver, todaysDate, todaysDate1, alarms, filePath);
 
 		Reporter.log("The process of verifying all API alarms created is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addStationMonitor() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding the new station monitor has started.", true);
 
 		mo.addStationMonitor(driver, branchName, newStationName, timeHHMMSS, filePath);
 
 		Reporter.log("The process of adding the new station monitor is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void editStation() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of editing the new station has started.", true);
 		stn.commonForStation(driver, branchName);
 		stn.editStation(driver, newStationName);
 
 		Reporter.log("The process of editing the new station is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addNewStation() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding the new station has started.", true);
 		stn.commonForStation(driver, branchName);
 		stn.addNewStation(driver, todaysDate, timeHHMMSS, filePath);
 
 		Reporter.log("The process of adding the new station is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void updateUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of updating users has started.", true);
 		users.commonForUser(driver, branchName);
 		users.updateUser(driver, branchName, updateUserFile, todaysDate, timeHHMMSS, st01N, st01R1);
 
 		Reporter.log("The process of updating users is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
@@ -644,7 +646,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter5MinHH = tc.timeAfter5MinHH;
 		timeAfter5MinMM = tc.timeAfter5MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of importing event with 1 minute reminder has started.", true);
 
 		cl.common_calendar(driver, branchName);
@@ -652,7 +654,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter5MinMM, st01R1, st01N);
 
 		Reporter.log("The process of importing event with 1 minute reminder is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -662,7 +664,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The verification process for direct and fallback calls, SMS, and emails for escalated alarms has started.",
 				true);
@@ -673,7 +675,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The verification process for direct and fallback calls, SMS, and emails for escalated alarms is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -683,7 +685,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The verification process for direct and fallback calls, SMS, and emails for extended alarms has started.",
 				true);
@@ -694,7 +696,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The verification process for direct and fallback calls, SMS, and emails for extended alarms is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -704,7 +706,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The verification process for direct and fallback calls, SMS, and emails has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.ManualAlarmForDircetCall(driver, st01N, st02N, todaysDate, timeHHMMSS, st01V1, st01V2, st02V1, st01FF1,
@@ -713,7 +715,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(
 				"The verification process for direct and fallback calls, SMS, and emails is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -727,7 +729,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter15MinHH = tc.timeAfter15MinHH;
 		imeAfter15MinMM = tc.timeAfter15MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating test alarm-recursive-monthly date-wise by Attribute for multi-station has started.",
 				true);
@@ -738,7 +740,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm-recursive-monthly date-wise by Attribute for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -751,7 +753,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter11MinHH = tc.timeAfter11MinHH;
 		timeAfter11MinMM = tc.timeAfter11MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating test alarm-recursive-monthly day-wise by Attribute for multi-station has started.",
 				true);
@@ -762,7 +764,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm-recursive-monthly day-wise by Attribute for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -775,7 +777,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter7MinHH = tc.timeAfter7MinHH;
 		timeAfter7MinMM = tc.timeAfter7MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating test alarm to check call and fallback with escalation alarm has started.",
 				true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
@@ -785,7 +787,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm to check call and fallback with escalation alarm is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 	}
 
@@ -797,7 +799,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter9MinHH = tc.timeAfter9MinHH;
 		timeAfter9MinMM = tc.timeAfter9MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating test alarm-recursive-weekly by resource for multi-station has started.",
 				true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
@@ -807,7 +809,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm-recursive-weekly by resource for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -820,7 +822,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter7MinHH = tc.timeAfter7MinHH;
 		timeAfter7MinMM = tc.timeAfter7MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating test alarm-recursive-daily time by resource for multi-station has started.",
 				true);
@@ -831,7 +833,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm-recursive-daily time by resource for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -847,7 +849,7 @@ public class A_testClassCreate extends b_baseClass {
 //		System.out.println(timeAfter5MinHH);
 //		System.out.println(timeAfter5MinMM);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating test alarm-one time by attribute with call, SMS and email for multi-station has started.",
 				true);
@@ -858,7 +860,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating test alarm-one time by attribute with call, SMS and email for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -874,7 +876,7 @@ public class A_testClassCreate extends b_baseClass {
 //		System.out.println(timeAfter5MinHH);
 //		System.out.println(timeAfter5MinMM);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating test alarm-one time by attribute for multi-station has started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.testAlarm_OneTime_Attribute(driver, st01N, todaysDate, timeAfter5MinHH, timeAfter5MinMM, st01V1, st01V2,
@@ -884,36 +886,36 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process of creating test alarm-one time by attribute for multi-station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
 
 	@Test
 	public void addVehicleUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding the vehicle user has started.", true);
 		users.commonForVehicleUser(driver, branchName);
 		users.addVehicleUser(driver, branchName, st01N, todaysDate, timeHHMMSS, resourceNewUser, filePath);
 		Reporter.log("The process of adding the vehicle user is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void importUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of importing users has started.", true);
 		users.commonForUser(driver, branchName);
 		users.importUser(driver, branchName, todaysDate, timeHHMMSS, st01N, st02N, todaysDateddmmyy, resourceNewUser,
 				importUserFile);
 
 		Reporter.log("The process of importing users is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addMultiRoleUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding a station user has started.", true);
 		users.commonForUser(driver, branchName);
 		users.AddUersBasicDetail(driver, branchName, todaysDate, timeHHMMSS, filePath, "MR");
@@ -921,24 +923,24 @@ public class A_testClassCreate extends b_baseClass {
 				resourceNewUser);
 
 		Reporter.log("The process of adding a multi role user is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addStataionUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding a station user has started.", true);
 		users.commonForUser(driver, branchName);
 		users.AddUersBasicDetail(driver, branchName, todaysDate, timeHHMMSS, filePath, "SR");
 		users.addStataionUser(driver, branchName, st01N, filePath);
 
 		Reporter.log("The process of adding a station user is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void addAppUser() throws Throwable {
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of adding a firefighter has started.", true);
 		users.commonForUser(driver, branchName);
 		users.AddUersBasicDetail(driver, branchName, todaysDate, timeHHMMSS, filePath, "AR");
@@ -946,19 +948,19 @@ public class A_testClassCreate extends b_baseClass {
 				resourceNewUser);
 
 		Reporter.log("The process of adding an App user is complete.", true);
-		Reporter.log(" ", true);
+		
 	}
 
 	@Test
 	public void sendMessageToChatGroupCreatedByFireFighter() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of sending message to chat group by firefighter has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByFireFighter(driver, ChatGroupByFireFighterMS);
 		Reporter.log("The process of sending message to chat group by firefighter is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -967,12 +969,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToChatGroupCreatedByAlarmLoop() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of sending message to chat group by alarm loop has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByAlarmLoop(driver, ChatGroupByAlarmLoopMS);
 		Reporter.log("The process of sending message to chat group by alarm loop is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -981,12 +983,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToChatGroupCreatedByResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of sending message to chat group by resource has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByResource(driver, ChatGroupByResourceMS);
 		Reporter.log("The process of sending message to chat group by resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -995,12 +997,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToChatGroupCreatedByAttribute() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of sending message to chat group by attribute has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByAttribute(driver, ChatGroupByAttributeMS);
 		Reporter.log("The process of sending message to chat group by attribute is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1009,13 +1011,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void createChatFroupByFireFighterMS() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating chat group by firefighter has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByFireFighterMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01FF1, st02FF1,
 				filePath);
 		Reporter.log("The process of creating chat group by firefighter is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1024,13 +1026,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void createChatFroupByAlarmLoopsMS() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating chat group by alarm loop has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByAlarmLoopsMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01Al1, st02Al1,
 				filePath);
 		Reporter.log("The process of creating chat group by alarm loop is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1039,12 +1041,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createChatFroupByResourceMS() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating chat group by resource has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByResourceMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
 		Reporter.log("The process of creating chat group by resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1053,13 +1055,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void createChatFroupByAttributeMS() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating chat group by attribute has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByAttributeMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01A1, st02A1, filePath);
 
 		Reporter.log("The process of creating chat group by attribute is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1068,7 +1070,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void TCAlarmTemplateCheckingValidation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking Alarm template validation has started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.TCAlarmTemplateCheckingValidation(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01A1,
@@ -1079,7 +1081,7 @@ public class A_testClassCreate extends b_baseClass {
 		at.TCAlarmTemplateCheckingValidation(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01A1,
 				st02A1, filePath);
 		Reporter.log("The process of checking Alarm template validation is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1088,13 +1090,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void TCNewAlarmLoopCheckingValidation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking validation for alarm loop has started.", true);
 		al.commonAlarmLoop(driver, branchName);
 		al.TCcreateNewAlarmLoop(driver, st02N, st01N, todaysDate, timeHHMMSS, st01R1, st02R1, st02V1, st01V1, st01FF1,
 				st02FF1);
 		Reporter.log("The process of checking validation for alarm loop is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1103,13 +1105,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void TCResourceValidationChecking() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking validation for alarm resource has started.", true);
 		ar.commonResource(driver, branchName);
 		ar.TCResourceValidationChecking(driver, st02N, st01N, todaysDate, timeHHMMSS, st02V1, st01V1, st01FF1, st02FF1,
 				filePath);
 		Reporter.log("The process of checking validation for alarm resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1119,7 +1121,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for checking validation for calendar event has been initiated.", true);
 		cl.common_calendar(driver, branchName);
 		cl.TCCalenderEventValidationChecking(driver, st01N, st02N, todaysDate, timeHHMMSS);
@@ -1127,7 +1129,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process for checking validation for calendar event has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1136,13 +1138,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void TCManualAlarmMSCheckingValidation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking validation for the Alarm has been initiated.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.TCManualAlarmMSCheckingValidation(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1);
 
 		Reporter.log("The process of checking validation for the Alarm has been completed.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1157,7 +1159,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for checking validation for information has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1167,7 +1169,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process for checking validation for information event has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1182,7 +1184,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for checking validation for information event has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1191,7 +1193,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process for checking validation for information event has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1201,12 +1203,12 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating event category  has been initiated..", true);
 		cl.common_calendar(driver, branchName);
 		cl.createEventCategory(driver, todaysDate, timeHHMMSS);
 		Reporter.log("The process for ccreating event category has been completed successfully.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1216,7 +1218,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 
 		Reporter.log("The process for creating calendar event by stations has been initiated..", true);
 		cl.common_calendar(driver, branchName);
@@ -1224,7 +1226,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(
 				"The process for creating calendar event by stations has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1239,7 +1241,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating calendar event by fire fighters has been initiated..", true);
 		cl.common_calendar(driver, branchName);
 		cl.createCalendarEventByFireFughterMS(driver, st01N, st02N, todaysDate, timeHHMMSS, timeAfter5MinHH,
@@ -1248,7 +1250,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process for creating calendar event by fire fighters has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1264,7 +1266,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter1Hrs20MinHH = tc.timeAfter1Hrs20MinHH;
 		timeAfter1Hrs20MinMM = tc.timeAfter1Hrs20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating calendar event by Resource has been initiated..", true);
 		cl.common_calendar(driver, branchName);
 		cl.createCalendarEventByResource(driver, st01N, todaysDate, timeHHMMSS, timeAfter1Hrs5MinHH,
@@ -1272,7 +1274,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(
 				"The process for creating calendar event by Resource has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1287,7 +1289,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating calendar event by attribute has been initiated..", true);
 		cl.common_calendar(driver, branchName);
 		cl.createCalendarEventByAttribute(driver, st01N, todaysDate, timeHHMMSS, timeAfter5MinHH, timeAfter5MinMM,
@@ -1295,7 +1297,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(
 				"The process for creating calendar event by attribute has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1305,7 +1307,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process for sending messages for full-day Information Events using stations has been initiated..",
 				true);
@@ -1316,7 +1318,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for sending messages for full-day Information Events using stations  has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1326,7 +1328,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating Alarm By Newly Added Template From Template Module has been initiated.",
 				true);
 		at.commonAlarmTemplate(driver, branchName);
@@ -1334,7 +1336,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating Alarm By Newly Added Template From Template Module has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1349,7 +1351,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new Information-Event full day using stations has been initiated.",
 				true);
 		info.common_information(driver, branchName);
@@ -1359,7 +1361,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new  Information-Event full day using stations has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1374,7 +1376,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new Information-Event using fire fighter  has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1384,7 +1386,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new Information-Event using fire fighter has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1400,7 +1402,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter1Hrs20MinHH = tc.timeAfter1Hrs20MinHH;
 		timeAfter1Hrs20MinMM = tc.timeAfter1Hrs20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new Information-Event using resource has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1409,7 +1411,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new Information-Event using resource has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1424,7 +1426,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new Information-Event using attribute has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1433,7 +1435,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new Information-Event using attribute has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1444,7 +1446,7 @@ public class A_testClassCreate extends b_baseClass {
 	{
 		tc.catchDateTime(driver);
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new monitor information using Fire Stations (MS) has been initiated.",
 				true);
 		info.common_information(driver, branchName);
@@ -1455,7 +1457,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new monitor information using Stations (MS) has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1470,7 +1472,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new monitor information using Fire Stations has been initiated.",
 				true);
 		info.common_information(driver, branchName);
@@ -1480,7 +1482,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new monitor information using Stations has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1495,7 +1497,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new monitor information using Fire Fighters has been initiated.",
 				true);
 		info.common_information(driver, branchName);
@@ -1505,7 +1507,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new monitor information using Fire Fighters has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1520,7 +1522,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinHH = tc.timeAfter20MinHH;
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new monitor information using Resource has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1529,7 +1531,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new monitor information using Resource has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1545,7 +1547,7 @@ public class A_testClassCreate extends b_baseClass {
 		timeAfter20MinMM = tc.timeAfter20MinMM;
 		List<String> attachFiles = Arrays.asList(infoDocx5MbFile, infoPdf5MbFile, infoPdf9MbFile, infoPdf9Mb2File,
 				infoWord10MbFile);
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process for creating a new monitor information using attributes has been initiated.", true);
 		info.common_information(driver, branchName);
 
@@ -1555,7 +1557,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process for creating a new monitor information using attributes has been completed successfully.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1564,14 +1566,14 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByNewEscResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating manual alarm by new escalation resource is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 
 		ma.manualAlarmByNewEscResource(driver, st01N, todaysDate, timeHHMMSS, filePath);
 		Reporter.log("The process of creating nmanual alarm by new escalation resource is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1580,12 +1582,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewEscalationResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new escaltion resource is started.", true);
 		ar.commonResource(driver, branchName);
 		ar.createNewEscalationResource(driver, st01N, todaysDate, timeHHMMSS, St1V3, st01FF2, filePath);
 		Reporter.log("The process of creating new escaltion resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1594,12 +1596,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewAlarmEscalation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm escaltion is started.", true);
 		ae.alarmEscaltionComman(driver, branchName);
 		ae.createNewAlarmEscalation(driver, st01N, NewResourceEsc, branchName);
 		Reporter.log("The process of creating new aalarm escaltion is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1608,13 +1610,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewAlarmTemplateByFirefighter() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm template by fire fighter is started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByFireFighter(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01FF1,
 				st02FF1);
 		Reporter.log("The process of creating new alarm template by fire fighter is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1623,12 +1625,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewAlarmTemplateByResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm template by resource is started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByResource(driver, todaysDate, timeHHMMSS, st02N, st01N, st01R1, st02R1);
 		Reporter.log("The process of creating new alarm template by resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1637,13 +1639,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewAlarmTemplateByAttribute() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm template by attribute is started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByAttribute(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01A1,
 				st02A1, filePath);
 		Reporter.log("The process of creating new alarm template by attribute is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1652,12 +1654,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewAlarmLoop() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm loop is started.", true);
 		al.commonAlarmLoop(driver, branchName);
 		al.createNewAlarmLoop(driver, st02N, st01N, todaysDate, timeHHMMSS, st01R1, st02R1);
 		Reporter.log("The process of creating new alarm loop is is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1666,12 +1668,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void createNewResource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating new alarm resource is started.", true);
 		ar.commonResource(driver, branchName);
 		ar.createNewResource(driver, st02N, st01N, todaysDate, timeHHMMSS, st02V1, st01V1, st01FF1, st02FF1, filePath);
 		Reporter.log("The process of creating new alarm resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1680,12 +1682,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToManualAlarmUser() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of send message to manual alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToManualAlarmUser(driver, ManualAlarmNameForChat, todaysDate, timeHHMMSS, branchName);
 		Reporter.log("The process of send message to manual alarm user is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1694,12 +1696,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToOldApiAlarmUser() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of send message to old api alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToOldApiAlarmUser(driver, AlarmNameForChatOlddApi, branchName);
 		Reporter.log("The process of send message to old api alarm user is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1708,12 +1710,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToNewApiAlarmUser() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of send message to new api alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToNewApiAlarmUser(driver, AlarmNameForChatNewdApi, branchName);
 		Reporter.log("The process of send message to new api alarm user is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1722,12 +1724,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void CheckAlarmExtendFunctionalityNewApi() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking extend alarm functionality  is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckAlarmExtendFunctionalityNewApi(driver, st01N, AlarmNameForChatNewdApi, branchName);
 		Reporter.log("The process ofchecking extend alarm functionality is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1736,13 +1738,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void CheckManualAlarmEscalationFunctionality() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of checking escaltion for manual alarm is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckManualAlarmEscalationFunctionalityForMultuStation(driver, manualAlarmNameForEsclationAlarm, st01N,
 				branchName);
 		Reporter.log("The process of checking escaltion for manual alarm is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1751,12 +1753,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void CheckApiAlarmEscalationFunctionality() throws Throwable
 
 	{
-  		Reporter.log(" ", true);
+  		
 		Reporter.log("The process of checking escaltion for api alarm is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckApiAlarmEscalationFunctionality(driver, apiAlarmNameForEsclationAlarm, branchName);
 		Reporter.log("The process of checking escaltion for api alarm is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1765,7 +1767,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void sendMessageToApiEsclationAlarm() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of send message to escalation alarm user is started.", true);
 
 		List<String> attachFiles = Arrays.asList(chatJpgFile, chatPngFile, chatGifFile, chatWordFile, chatCsvFile,
@@ -1776,7 +1778,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToApiEsclationAlarm(driver, apiAlarmNameForEsclationAlarm, attachFiles);
 		Reporter.log("The process of send message to escalation alarm user is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1785,7 +1787,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualaByAttributeMSLP() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a low priority multi station manual alarm by attribute  is started.",
 				true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
@@ -1795,7 +1797,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process of creating a low priority multi station manual alarm by attribute is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1804,13 +1806,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualaByAttributeSingleStation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by attribute  is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualaByAttributeSingleStation(driver, st01N, todaysDate, timeHHMMSS, st01V1, st01V2, st01A1, filePath);
 
 		Reporter.log("The process of creating a manual alarm by attribute is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1819,7 +1821,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualaByAttributeExtend1To01StEscResourceFrom02() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating a manual alarm by attribute st2 and extend to st1 by resource is started.",
 				true);
@@ -1830,7 +1832,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating a manual alarm by attribute st2 and extend to st1 by resource is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1839,13 +1841,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByResourceMsHP() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by resource-HP is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByResourceMsHP(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
 
 		Reporter.log("The process of creating a manual alarm by resource-HP is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1854,13 +1856,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByResourceMsLP() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by resource-LP is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByResourceMsLP(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
 
 		Reporter.log("The process of creating a manual alarm by esource-LP is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1869,13 +1871,13 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByOldEsclationTemplateFromSt02ToSt01() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by template is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByOldEsclationTemplateFromSt02ToSt01(driver, st02EscSt01t1, TemplateAlarmTitle, filePath);
 
 		Reporter.log("The process of creating a manual alarm by template is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1884,12 +1886,12 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByNewREsource() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by new resource  is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByNewREsource(driver, st01N, todaysDate, timeHHMMSS, filePath);
 		Reporter.log("The process of creating a manual alarm by new resource is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1898,13 +1900,13 @@ public class A_testClassCreate extends b_baseClass {
 //	public void manualAlarmByNewTemplate() throws Throwable
 //
 //	{
-//		Reporter.log(" ", true);
+//		
 //		Reporter.log("The process of creating a manual alarm by new template is started.", true);
 //		ma.commonForManualAlarm(driver, deptN, branchName);
 //		ma.manualAlarmByNewTemplate (driver, st02t1);
 //
 //		Reporter.log("The process of creating a manual alarm by new template is complete.", true);
-//		Reporter.log(" ", true);
+//		
 //		Thread.sleep(3000);
 //
 //	}
@@ -1913,7 +1915,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByEscResourceMs() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by escaltion resource-multi station is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByEscResourceMS(driver, st02N, todaysDate, timeHHMMSS, st02REsc, filePath);
@@ -1922,7 +1924,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process of creating a manual alarm by escaltion resource-multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1931,7 +1933,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByEscResourceSingleStation() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by escaltion resource-single station is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByEscResourceSingleStation(driver, st01N, todaysDate, timeHHMMSS, st01REsc, filePath);
@@ -1940,7 +1942,7 @@ public class A_testClassCreate extends b_baseClass {
 				GREEN + GREEN
 						+ "The process of creating a manual alarm by escaltion resource-single station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1949,14 +1951,14 @@ public class A_testClassCreate extends b_baseClass {
 	public void manualAlarmByUersMs() throws Throwable
 
 	{
-		Reporter.log(" ", true);
+		
 		Reporter.log("The process of creating a manual alarm by firefighter is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByUersMs(driver, st01N, st02N, todaysDate, timeHHMMSS, st01V1, st01V2, st02V1, st01FF1, st01FF2,
 				st02FF1, filePath);
 
 		Reporter.log("The process of creating a manual alarm by firefighter is complete.", true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1968,7 +1970,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Monthly Test alarm-recursive-daily-Attribute-09:00 Time by resource for multi station is started.",
 				true);
@@ -1979,7 +1981,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Monthly Test alarm-recursive-daily-Attribute-09:00 Time by resource for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -1989,7 +1991,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Monthly Test alarm-recursive-daily-Resource-09:05 Time by resource for multi station is started.",
 				true);
@@ -2000,7 +2002,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Monthly Test alarm-recursive-daily-Resource-09:05 Time by resource for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2010,7 +2012,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Monthly Test alarm-recursive-daily-Users-09:10 Time by resource for multi station is started.",
 				true);
@@ -2021,7 +2023,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Monthly Test alarm-recursive-daily-Users-09:10 Time by resource for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2031,7 +2033,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Monthly Test alarm-recursive-daily-Resource-18:55 Time by resource for multi station is started.",
 				true);
@@ -2041,7 +2043,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Monthly Test alarm-recursive-daily-Resource-18:55 Time by resource for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2051,7 +2053,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-weekly-Monday-Attribute-09:15 by resource for multi station is started.",
 				true);
@@ -2062,7 +2064,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating  Test alarm-recursive-weekly-Monday-Attribute by resource-09:15 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2072,7 +2074,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-weekly-Wednesday-Resource-09:15 for multi station is started.",
 				true);
@@ -2083,7 +2085,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating  Test alarm-recursive-weekly-Wednesday-Resource-09:15 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2093,7 +2095,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-weekly-Friday-Users-09:15 for multi station is started.",
 				true);
@@ -2103,7 +2105,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating  Test alarm-recursive-weekly-Friday-Users-09:15 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2113,7 +2115,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is started.",
 				true);
@@ -2124,7 +2126,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2134,7 +2136,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is started.",
 				true);
@@ -2145,7 +2147,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2155,7 +2157,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Resource-09:30 for multi station is started.",
 				true);
@@ -2166,7 +2168,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Resource for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2178,7 +2180,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is started.",
 				true);
@@ -2189,7 +2191,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2199,7 +2201,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is started.",
 				true);
@@ -2210,7 +2212,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2220,7 +2222,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-First friday-Resource-09:30 for multi station is started.",
 				true);
@@ -2231,7 +2233,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:30 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2241,7 +2243,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-montly for 1st date-Attribute-09:35 for multi station is started.",
 				true);
@@ -2252,7 +2254,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Attribute-09:35 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2262,7 +2264,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-montly for 1st date-Resource-09:40 for multi station is started.",
 				true);
@@ -2273,7 +2275,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Resource-09:40 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2283,7 +2285,7 @@ public class A_testClassCreate extends b_baseClass {
 
 	{
 
-		Reporter.log(" ", true);
+		
 		Reporter.log(
 				"The process of creating Test alarm-recursive-montly for 1st date-Users-09:45 for multi station is started.",
 				true);
@@ -2294,7 +2296,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log(GREEN + GREEN
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Users-09:45 for multi station is complete.",
 				true);
-		Reporter.log(" ", true);
+		
 		Thread.sleep(3000);
 
 	}
@@ -2370,7 +2372,7 @@ public class A_testClassCreate extends b_baseClass {
 	@AfterMethod(alwaysRun = true)
 	public void backToHomePage2(ITestResult result) throws Throwable {
 
-		Thread.sleep(2000);
+		Thread.sleep(4000);
 		
 		if (result.getStatus() == ITestResult.FAILURE) {
 
@@ -2388,6 +2390,8 @@ public class A_testClassCreate extends b_baseClass {
 		hp.backToHomePage(driver, branchName);
 		
 		Thread.sleep(2000);
+		
+		Reporter.log(" ", true);
 
 	}
 
@@ -2396,7 +2400,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		lp.logOut(driver);
 		Reporter.log("Logout sucessfully.", true);
-		Reporter.log(" ", true);
+		
 
 	}
 
@@ -2410,7 +2414,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void AfterSute() {
 		driver.quit();
 		Reporter.log("Browser close sucessfully.", true);
-		Reporter.log(" ", true);
+		
 		Reporter.log("Good to see you again.", true);
 
 		long endTime = System.currentTimeMillis();

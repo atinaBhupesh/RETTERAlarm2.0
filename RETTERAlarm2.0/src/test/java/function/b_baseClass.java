@@ -584,6 +584,7 @@ public class b_baseClass {
 	
 	public void verifyConditions() {
 
+		System.out.println(RED+"Verification failed.");
 		Assert.fail(RED + "Verification failed.");
 			 
 

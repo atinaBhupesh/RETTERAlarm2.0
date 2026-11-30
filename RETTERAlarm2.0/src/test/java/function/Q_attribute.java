@@ -69,8 +69,17 @@ public class Q_attribute extends b_baseClass {
 		act.sendKeys("BG_Attribute").perform();
 		Thread.sleep(1000);
 		searchButton.click();
+		
+		
 		int availabeAttribute = availableBGAttribute.size();
-		System.out.println("Total Attribute availabe for Delete-" + availabeAttribute);
+				
+		if (availabeAttribute==0)
+		{
+			System.out.println(GREEN+"No Attribute for delete. ");
+			
+		}
+		else {
+			System.out.println("Total Attribute availabe for Delete-" + availabeAttribute);
 
 		driver.navigate().refresh();
 		Thread.sleep(2000);
@@ -89,6 +98,7 @@ public class Q_attribute extends b_baseClass {
 		}
 
 		System.out.println(GREEN + "Total deleted attribute-" + count);
+		}
 	}
 
 	public void updateAttribute(WebDriver driver, String newAttribute) throws Throwable {

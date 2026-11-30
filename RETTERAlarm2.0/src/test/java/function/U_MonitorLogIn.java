@@ -38,8 +38,9 @@ public class U_MonitorLogIn extends b_baseClass {
 	
 	
 	 @FindBy(xpath="//span[@class=\"titletext ng-tns-c139150237-3\"]")private WebElement activeAlarmTitle; ;
-	// @FindBy(xpath="")private WebElement ;
-	// @FindBy(xpath="")private WebElement ;
+	 @FindBy(xpath="//img[@src=\"assets/img/icon/gear_white.png\"]")private WebElement setting;
+	 @FindBy(xpath="//a[text()=\"Logout\"]")private WebElement logOut ;
+	 @FindBy(xpath="//h1[text()=\"RETTERAlarm Monitor - Login\"]")private WebElement logInPageMessage;
 	// @FindBy(xpath="")private WebElement ;
 	// @FindBy(xpath="")private WebElement ;
 	// @FindBy(xpath="")private WebElement ;
@@ -116,7 +117,15 @@ public class U_MonitorLogIn extends b_baseClass {
 
 	    } finally {
 	        if (driver.getWindowHandles().size() > 1) {
+	           System.out.println("Hello");
+	            Thread.sleep(3000);
+	            setting.click();
+	            Thread.sleep(2000);
+	            Actions act = new Actions (driver);
+	            act.moveToElement(logOut).click().perform();
+	            Thread.sleep(2000);
 	            driver.close();
+	            
 	        }
 
 	        driver.switchTo().window(parentWindow);
@@ -213,8 +222,32 @@ public class U_MonitorLogIn extends b_baseClass {
 			}
 		}
 
-		driver.close();
-		driver.switchTo().window(parentWindow);
+	
+        Thread.sleep(3000);
+        setting.click();
+        Thread.sleep(2000);
+        Actions act = new Actions (driver);
+        act.moveToElement(logOut).click().perform();
+        Thread.sleep(2000);
+        
+        String alarmststus= logInPageMessage.getText();
+//        System.out.println(alarmststus);
+
+        
+		if (alarmststus.equals("RETTERAlarm Monitor - Login")) {
+
+			
+			System.out.println("Monitor Logout properly.");
+	        driver.close();
+			driver.switchTo().window(parentWindow);
+		
+		}
+		
+		else {
+			System.out.println(RED + "Monitor Not Logout properly");
+			verifyConditions();
+		}
+        
 	}
 
 	public void cloesedAlarmFromMonitor(WebDriver driver, String branchName, String St01M1) throws Throwable {
