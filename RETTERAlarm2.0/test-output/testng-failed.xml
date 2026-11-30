@@ -5,16 +5,19 @@
     <classes>
       <class name="function.A_testClassCreate">
         <methods>
+          <include name="createEventCategory"/>
+          <include name="sendMessageToChatGroupCreatedByFireFighter"/>
+          <include name="sendMessageToChatGroupCreatedByResource"/>
+          <include name="createChatFroupByFireFighterMS"/>
+          <include name="logOut"/>
+          <include name="createChatFroupByResourceMS"/>
+          <include name="AfterSute"/>
+          <include name="createChatFroupByAlarmLoopsMS"/>
           <include name="AfterTest"/>
-          <include name="sendMessageToApiEsclationAlarm"/>
           <include name="BeforeSuite"/>
-          <include name="sendMessageToOldApiAlarmUser"/>
           <include name="backToHomePage2"/>
           <include name="BeforeTest"/>
           <include name="backToHomePage"/>
-          <include name="logOut"/>
-          <include name="AfterSute"/>
-          <include name="sendMessageToNewApiAlarmUser"/>
           <include name="createObject"/>
         </methods>
       </class> <!-- function.A_testClassCreate -->

@@ -122,7 +122,8 @@ public class R_FileSections extends b_baseClass {
 
 		if (!title.contains(expectedTitle)) {
 			System.out.println(RED + title);
-			throw new org.testng.SkipException("Verification condition not met");
+
+			Assert.fail();
 		}
 
 		System.out.println(GREEN + title);

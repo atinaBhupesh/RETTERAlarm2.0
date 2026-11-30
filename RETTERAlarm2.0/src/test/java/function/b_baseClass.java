@@ -18,6 +18,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.io.FileHandler;
+import org.testng.Assert;
 import org.testng.Reporter;
 import org.testng.asserts.SoftAssert;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
@@ -579,4 +580,14 @@ public class b_baseClass {
 		js.executeScript("document.body.style.transform='scale(0.8)';" + "document.body.style.transformOrigin='0 0';");
 	}
 
+	
+	
+	public void verifyConditions() {
+
+		Assert.fail(RED + "Verification failed.");
+			 
+
+	       
+	    
+	}
 }

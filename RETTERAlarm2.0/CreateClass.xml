@@ -6,13 +6,14 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-					<include name="sendMessageToApiEsclationAlarm" />
 
+				
+				<include name="sendMessageToChatGroupCreatedByAttribute" />
+				<include name="sendMessageToChatGroupCreatedByResource" />
+				<include name="sendMessageToChatGroupCreatedByAlarmLoop" />
+				<include name="sendMessageToChatGroupCreatedByFireFighter" />
 
-				<include name="sendMessageToNewApiAlarmUser" />
-				<include name="sendMessageToOldApiAlarmUser" />
-
-
+					
 			</methods>
 
 		</classes>

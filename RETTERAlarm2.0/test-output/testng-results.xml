@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="0" failed="0" skipped="3">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
@@ -11,312 +11,333 @@
       <![CDATA[ ]]>
     </line>
     <line>
-      <![CDATA[The process of send message to escalation alarm user is started.]]>
+      <![CDATA[The process for creating event category  has been initiated..]]>
+    </line>
+    <line>
+      <![CDATA[The process for ccreating event category has been completed successfully.]]>
     </line>
     <line>
       <![CDATA[ ]]>
     </line>
     <line>
-      <![CDATA[The process of send message to new api alarm user is started.]]>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of sending message to chat group by firefighter has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of sending message to chat group by firefighter is complete.]]>
     </line>
     <line>
       <![CDATA[ ]]>
     </line>
     <line>
-      <![CDATA[The process of send message to old api alarm user is started.]]>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of sending message to chat group by resource has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of sending message to chat group by resource is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by firefighter has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by firefighter is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by resource has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by resource is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by alarm loop has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of creating chat group by alarm loop is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[Logout sucessfully.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[Refresh the URL before successfully closing the browser.]]>
+    </line>
+    <line>
+      <![CDATA[Browser close sucessfully.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[Good to see you again.]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-11-27T17:05:37 IST" name="Suite" finished-at="2026-11-27T17:07:09 IST" duration-ms="92273">
+  <suite started-at="2026-11-30T16:06:32 IST" name="Failed suite [Suite]" finished-at="2026-11-30T16:10:41 IST" duration-ms="248804">
     <groups>
     </groups>
-    <test started-at="2026-11-27T17:05:37 IST" name="Test" finished-at="2026-11-27T17:07:09 IST" duration-ms="92273">
+    <test started-at="2026-11-30T16:06:32 IST" name="Test(failed)" finished-at="2026-11-30T16:10:41 IST" duration-ms="248804">
       <class name="function.A_testClassCreate">
-        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:05:31 IST" name="BeforeSuite" finished-at="2026-11-27T17:05:37 IST" duration-ms="6054" status="PASS">
+        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:06:27 IST" name="BeforeSuite" finished-at="2026-11-30T16:06:32 IST" duration-ms="5284" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeSuite -->
-        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:05:37 IST" name="BeforeTest" finished-at="2026-11-27T17:05:44 IST" duration-ms="7328" status="PASS">
+        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:06:32 IST" name="BeforeTest" finished-at="2026-11-30T16:06:40 IST" duration-ms="7871" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logged in user-bhupesh+live_bhdeptuser@atinatechnology.in]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeTest -->
-        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:05:44 IST" name="createObject" finished-at="2026-11-27T17:05:44 IST" duration-ms="8" status="PASS">
+        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:06:40 IST" name="createObject" finished-at="2026-11-30T16:06:40 IST" duration-ms="9" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createObject -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:05:44 IST" name="backToHomePage" finished-at="2026-11-27T17:05:46 IST" duration-ms="1742" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:06:40 IST" name="backToHomePage" finished-at="2026-11-30T16:06:42 IST" duration-ms="1956" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage -->
-        <test-method signature="sendMessageToApiEsclationAlarm()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:05:46 IST" name="sendMessageToApiEsclationAlarm" finished-at="2026-11-27T17:06:09 IST" duration-ms="23449" status="SKIP">
-          <exception class="org.testng.SkipException">
-            <message>
-              <![CDATA[Verification condition not met]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Verification condition not met
-at function.F_manualTestAlarm.sendMessageToApiEsclationAlarm(F_manualTestAlarm.java:4091)
-at function.A_testClassCreate.sendMessageToApiEsclationAlarm(A_testClassCreate.java:1777)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+        <test-method signature="createEventCategory()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:06:42 IST" name="createEventCategory" finished-at="2026-11-30T16:07:02 IST" duration-ms="19837" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[ ]]>
             </line>
             <line>
-              <![CDATA[The process of send message to escalation alarm user is started.]]>
+              <![CDATA[The process for creating event category  has been initiated..]]>
+            </line>
+            <line>
+              <![CDATA[The process for ccreating event category has been completed successfully.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
             </line>
           </reporter-output>
-        </test-method> <!-- sendMessageToApiEsclationAlarm -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:09 IST" name="backToHomePage2" finished-at="2026-11-27T17:06:11 IST" duration-ms="2010" status="PASS">
+        </test-method> <!-- createEventCategory -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:02 IST" name="backToHomePage2" finished-at="2026-11-30T16:07:11 IST" duration-ms="9206" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=sendMessageToApiEsclationAlarm status=SKIP method=A_testClassCreate.sendMessageToApiEsclationAlarm()[pri:0, instance:function.A_testClassCreate@55182842]]]]>
+                <![CDATA[[TestResult name=createEventCategory status=SUCCESS method=A_testClassCreate.createEventCategory()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:11 IST" name="backToHomePage" finished-at="2026-11-27T17:06:13 IST" duration-ms="1800" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:11 IST" name="backToHomePage" finished-at="2026-11-30T16:07:13 IST" duration-ms="1827" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage -->
-        <test-method signature="sendMessageToNewApiAlarmUser()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:13 IST" name="sendMessageToNewApiAlarmUser" finished-at="2026-11-27T17:06:33 IST" duration-ms="19833" status="SKIP">
-          <exception class="org.testng.SkipException">
-            <message>
-              <![CDATA[Verification condition not met]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Verification condition not met
-at function.F_manualTestAlarm.sendMessageToNewApiAlarmUser(F_manualTestAlarm.java:4243)
-at function.A_testClassCreate.sendMessageToNewApiAlarmUser(A_testClassCreate.java:1714)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+        <test-method signature="sendMessageToChatGroupCreatedByFireFighter()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:13 IST" name="sendMessageToChatGroupCreatedByFireFighter" finished-at="2026-11-30T16:07:30 IST" duration-ms="17615" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[ ]]>
             </line>
             <line>
-              <![CDATA[The process of send message to new api alarm user is started.]]>
+              <![CDATA[The process of sending message to chat group by firefighter has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of sending message to chat group by firefighter is complete.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
             </line>
           </reporter-output>
-        </test-method> <!-- sendMessageToNewApiAlarmUser -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:33 IST" name="backToHomePage2" finished-at="2026-11-27T17:06:35 IST" duration-ms="2003" status="PASS">
+        </test-method> <!-- sendMessageToChatGroupCreatedByFireFighter -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:30 IST" name="backToHomePage2" finished-at="2026-11-30T16:07:40 IST" duration-ms="9232" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=sendMessageToNewApiAlarmUser status=SKIP method=A_testClassCreate.sendMessageToNewApiAlarmUser()[pri:0, instance:function.A_testClassCreate@55182842]]]]>
+                <![CDATA[[TestResult name=sendMessageToChatGroupCreatedByFireFighter status=SUCCESS method=A_testClassCreate.sendMessageToChatGroupCreatedByFireFighter()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:35 IST" name="backToHomePage" finished-at="2026-11-27T17:06:36 IST" duration-ms="1657" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:40 IST" name="backToHomePage" finished-at="2026-11-30T16:07:41 IST" duration-ms="1599" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage -->
-        <test-method signature="sendMessageToOldApiAlarmUser()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:36 IST" name="sendMessageToOldApiAlarmUser" finished-at="2026-11-27T17:06:57 IST" duration-ms="20343" status="SKIP">
-          <exception class="org.testng.SkipException">
-            <message>
-              <![CDATA[Verification condition not met]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Verification condition not met
-at function.F_manualTestAlarm.sendMessageToOldApiAlarmUser(F_manualTestAlarm.java:3298)
-at function.A_testClassCreate.sendMessageToOldApiAlarmUser(A_testClassCreate.java:1700)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+        <test-method signature="sendMessageToChatGroupCreatedByResource()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:41 IST" name="sendMessageToChatGroupCreatedByResource" finished-at="2026-11-30T16:07:59 IST" duration-ms="17604" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[ ]]>
             </line>
             <line>
-              <![CDATA[The process of send message to old api alarm user is started.]]>
+              <![CDATA[The process of sending message to chat group by resource has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of sending message to chat group by resource is complete.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
             </line>
           </reporter-output>
-        </test-method> <!-- sendMessageToOldApiAlarmUser -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:57 IST" name="backToHomePage2" finished-at="2026-11-27T17:06:59 IST" duration-ms="2001" status="PASS">
+        </test-method> <!-- sendMessageToChatGroupCreatedByResource -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:07:59 IST" name="backToHomePage2" finished-at="2026-11-30T16:08:08 IST" duration-ms="9429" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=sendMessageToOldApiAlarmUser status=SKIP method=A_testClassCreate.sendMessageToOldApiAlarmUser()[pri:0, instance:function.A_testClassCreate@55182842]]]]>
+                <![CDATA[[TestResult name=sendMessageToChatGroupCreatedByResource status=SUCCESS method=A_testClassCreate.sendMessageToChatGroupCreatedByResource()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:06:59 IST" name="logOut" finished-at="2026-11-27T17:07:09 IST" duration-ms="10072" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchElementException">
-            <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[@href="/admin/users/logout"]"}
-  (Session info: chrome=158.0.8127.37)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c4baf3ae85873e12dadfe5bb4e34b4d1, findElement {value=//a[@href="/admin/users/logout"], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49654}, goog:processID: 29636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49654/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c4baf3ae85873e12dadfe5bb4e34b4d1]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@href="/admin/users/logout"]"}
-  (Session info: chrome=158.0.8127.37)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c4baf3ae85873e12dadfe5bb4e34b4d1, findElement {value=//a[@href="/admin/users/logout"], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49654}, goog:processID: 29636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49654/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c4baf3ae85873e12dadfe5bb4e34b4d1
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-at function.C_logIn_logOut.logOut(C_logIn_logOut.java:52)
-at function.A_testClassCreate.logOut(A_testClassCreate.java:2394)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:229)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:215)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:131)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:08:08 IST" name="backToHomePage" finished-at="2026-11-30T16:08:10 IST" duration-ms="1689" status="PASS">
           <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="createChatFroupByFireFighterMS()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:08:10 IST" name="createChatFroupByFireFighterMS" finished-at="2026-11-30T16:08:45 IST" duration-ms="35079" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by firefighter has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by firefighter is complete.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createChatFroupByFireFighterMS -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:08:45 IST" name="backToHomePage2" finished-at="2026-11-30T16:08:54 IST" duration-ms="9196" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createChatFroupByFireFighterMS status=SUCCESS method=A_testClassCreate.createChatFroupByFireFighterMS()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:08:54 IST" name="backToHomePage" finished-at="2026-11-30T16:08:56 IST" duration-ms="1623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="createChatFroupByResourceMS()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:08:56 IST" name="createChatFroupByResourceMS" finished-at="2026-11-30T16:09:30 IST" duration-ms="34556" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by resource has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by resource is complete.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createChatFroupByResourceMS -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:09:30 IST" name="backToHomePage2" finished-at="2026-11-30T16:09:41 IST" duration-ms="10496" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createChatFroupByResourceMS status=SUCCESS method=A_testClassCreate.createChatFroupByResourceMS()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:09:41 IST" name="backToHomePage" finished-at="2026-11-30T16:09:44 IST" duration-ms="2756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="createChatFroupByAlarmLoopsMS()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:09:44 IST" name="createChatFroupByAlarmLoopsMS" finished-at="2026-11-30T16:10:28 IST" duration-ms="44289" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by alarm loop has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of creating chat group by alarm loop is complete.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createChatFroupByAlarmLoopsMS -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:10:28 IST" name="backToHomePage2" finished-at="2026-11-30T16:10:37 IST" duration-ms="9181" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createChatFroupByAlarmLoopsMS status=SUCCESS method=A_testClassCreate.createChatFroupByAlarmLoopsMS()[pri:0, instance:function.A_testClassCreate@3270d194]]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:10:37 IST" name="logOut" finished-at="2026-11-30T16:10:41 IST" duration-ms="3716" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout sucessfully.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
           </reporter-output>
         </test-method> <!-- logOut -->
-        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:07:09 IST" name="AfterTest" finished-at="2026-11-27T17:07:09 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:10:41 IST" name="AfterTest" finished-at="2026-11-30T16:10:41 IST" duration-ms="1" status="PASS">
           <reporter-output>
+            <line>
+              <![CDATA[Refresh the URL before successfully closing the browser.]]>
+            </line>
           </reporter-output>
         </test-method> <!-- AfterTest -->
-        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassCreate@55182842]" started-at="2026-11-27T17:07:09 IST" name="AfterSute" finished-at="2026-11-27T17:07:09 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassCreate@3270d194]" started-at="2026-11-30T16:10:41 IST" name="AfterSute" finished-at="2026-11-30T16:10:41 IST" duration-ms="588" status="PASS">
           <reporter-output>
+            <line>
+              <![CDATA[Browser close sucessfully.]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[Good to see you again.]]>
+            </line>
           </reporter-output>
         </test-method> <!-- AfterSute -->
       </class> <!-- function.A_testClassCreate -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+    </test> <!-- Test(failed) -->
+  </suite> <!-- Failed suite [Suite] -->
 </testng-results>

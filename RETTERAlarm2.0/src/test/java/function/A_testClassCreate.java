@@ -247,7 +247,7 @@ public class A_testClassCreate extends b_baseClass {
 				activeAlarmDetailsText, activeAlarmAdditionalInformationText, activeAlarmObjectText,
 				activeAlarmAnnotationText);
 
-		Reporter.log(GREEN + GREEN + "The process of verifing alarm details with monitor is complete.", true);
+		Reporter.log("The process of verifing alarm details with monitor is complete.", true);
 		Reporter.log(" ", true);
 
 	}
@@ -261,7 +261,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.getAlarmDetailsFromWeb(driver, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of get details of active alarm has started. is complete.", true);
+		Reporter.log("The process of get details of active alarm has started. is complete.", true);
 		Reporter.log(" ", true);
 
 	}
@@ -283,7 +283,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mlogin.checkAlarmDisplayedOnMonitors(driver, branchName, St01M1, createdAlarmTitles);
 
-		Reporter.log(GREEN + GREEN + "The process of monitor login is complete.", true);
+		Reporter.log("The process of monitor login is complete.", true);
 
 	}
 
@@ -298,7 +298,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.verifyAllAlarmsCretaed(driver, todaysDate, todaysDate1, alarms, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of verifying all test alarms created after cron run is complete.",
+		Reporter.log("The process of verifying all test alarms created after cron run is complete.",
 				true);
 		Reporter.log(" ", true);
 	}
@@ -311,7 +311,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		checkL.commanCheckList(driver, branchName, deptN, st01N, "AlarmChecklists", timeHHMMSSG);
 
-		Reporter.log(GREEN + GREEN + "The process of creating the Alarm check list is complete.", true);
+		Reporter.log("The process of creating the Alarm check list is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -323,7 +323,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		checkL.commanCheckList(driver, branchName, deptN, st01N, "NormalChecklists", timeHHMMSSG);
 
-		Reporter.log(GREEN + GREEN + "The process of creating the Normal check list is complete.", true);
+		Reporter.log("The process of creating the Normal check list is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -335,7 +335,7 @@ public class A_testClassCreate extends b_baseClass {
 		info.common_information(driver, branchName);
 		info.createInformationWithEmailSms(driver, st01N, todaysDate, timeHHMMSS, st01RCallSms, branchName);
 
-		Reporter.log(GREEN + GREEN + "The process of creating information with email and SMS is complete.", true);
+		Reporter.log("The process of creating information with email and SMS is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -367,7 +367,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter9MinMMG, todaysDayG, tomorrowDayG, dayAfterFourDaysG, timeAfter11MinHHG, timeAfter11MinMMG,
 				filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating availability request for multiple days is complete.",
+		Reporter.log("The process of creating availability request for multiple days is complete.",
 				true);
 		Reporter.log(" ", true);
 	}
@@ -400,7 +400,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter9MinMMG, todaysDayG, tomorrowDayG, dayAfterFourDaysG, timeAfter11MinHHG, timeAfter11MinMMG,
 				filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating availability request for recursive schedule is complete.",
+		Reporter.log("The process of creating availability request for recursive schedule is complete.",
 				true);
 		Reporter.log(" ", true);
 	}
@@ -432,7 +432,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter9MinMMG, todaysDayG, tomorrowDayG, dayAfterFourDaysG, timeAfter11MinHHG, timeAfter11MinMMG,
 				filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating availability request for one-time scheduled is complete.",
+		Reporter.log("The process of creating availability request for one-time scheduled is complete.",
 				true);
 		Reporter.log(" ", true);
 	}
@@ -465,7 +465,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter9MinMMG, todaysDayG, tomorrowDayG, dayAfterFourDaysG, timeAfter11MinHHG, timeAfter11MinMMG,
 				filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating availability request for one-time immediate is complete.",
+		Reporter.log("The process of creating availability request for one-time immediate is complete.",
 				true);
 		Reporter.log(" ", true);
 	}
@@ -535,7 +535,7 @@ public class A_testClassCreate extends b_baseClass {
 		fs.commanForDocumentation(driver);
 		fs.addNewFile(driver, branchName, deptN, st01N, timeHHMMSS, infoDocx5MbFile, infoPdf5MbFile);
 
-		Reporter.log(GREEN + GREEN + "The process of adding a new file is complete.", true);
+		Reporter.log("The process of adding a new file is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -547,7 +547,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mo.editOverviewMonitor(driver, branchName, newOverviewMonitorName, timeHHMMSS);
 
-		Reporter.log(GREEN + GREEN + "The process of editing the new overview monitor is complete.", true);
+		Reporter.log("The process of editing the new overview monitor is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -558,7 +558,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mo.addOverviewMonitor(driver, branchName, deptN, timeHHMMSS, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of adding the new overview monitor is complete.", true);
+		Reporter.log("The process of adding the new overview monitor is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -569,7 +569,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mo.editStationMonitor(driver, branchName, newStationMonitorName, newStationName, timeHHMMSS);
 
-		Reporter.log(GREEN + GREEN + "The process of editing the new station monitor is complete.", true);
+		Reporter.log("The process of editing the new station monitor is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -587,7 +587,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		ma.verifyAllAlarmsCretaed(driver, todaysDate, todaysDate1, alarms, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of verifying all API alarms created is complete.", true);
+		Reporter.log("The process of verifying all API alarms created is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -598,7 +598,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		mo.addStationMonitor(driver, branchName, newStationName, timeHHMMSS, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of adding the new station monitor is complete.", true);
+		Reporter.log("The process of adding the new station monitor is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -609,7 +609,7 @@ public class A_testClassCreate extends b_baseClass {
 		stn.commonForStation(driver, branchName);
 		stn.editStation(driver, newStationName);
 
-		Reporter.log(GREEN + GREEN + "The process of editing the new station is complete.", true);
+		Reporter.log("The process of editing the new station is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -620,7 +620,7 @@ public class A_testClassCreate extends b_baseClass {
 		stn.commonForStation(driver, branchName);
 		stn.addNewStation(driver, todaysDate, timeHHMMSS, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of adding the new station is complete.", true);
+		Reporter.log("The process of adding the new station is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -631,7 +631,7 @@ public class A_testClassCreate extends b_baseClass {
 		users.commonForUser(driver, branchName);
 		users.updateUser(driver, branchName, updateUserFile, todaysDate, timeHHMMSS, st01N, st01R1);
 
-		Reporter.log(GREEN + GREEN + "The process of updating users is complete.", true);
+		Reporter.log("The process of updating users is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -651,7 +651,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.importEventWith1minReminder(driver, importEventFile, todaysDate, timeHHMMSS, timeAfter5MinHH,
 				timeAfter5MinMM, st01R1, st01N);
 
-		Reporter.log(GREEN + GREEN + "The process of importing event with 1 minute reminder is complete.", true);
+		Reporter.log("The process of importing event with 1 minute reminder is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -711,7 +711,7 @@ public class A_testClassCreate extends b_baseClass {
 				st01FF2, st01FFEmailCallSms, st01FFEmailCallSms_FallBack, st02FF1);
 
 		Reporter.log(
-				GREEN + GREEN + "The verification process for direct and fallback calls, SMS, and emails is complete.",
+				"The verification process for direct and fallback calls, SMS, and emails is complete.",
 				true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
@@ -895,7 +895,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of adding the vehicle user has started.", true);
 		users.commonForVehicleUser(driver, branchName);
 		users.addVehicleUser(driver, branchName, st01N, todaysDate, timeHHMMSS, resourceNewUser, filePath);
-		Reporter.log(GREEN + GREEN + "The process of adding the vehicle user is complete.", true);
+		Reporter.log("The process of adding the vehicle user is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -907,7 +907,7 @@ public class A_testClassCreate extends b_baseClass {
 		users.importUser(driver, branchName, todaysDate, timeHHMMSS, st01N, st02N, todaysDateddmmyy, resourceNewUser,
 				importUserFile);
 
-		Reporter.log(GREEN + GREEN + "The process of importing users is complete.", true);
+		Reporter.log("The process of importing users is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -920,7 +920,7 @@ public class A_testClassCreate extends b_baseClass {
 		users.addMultiRoleUser(driver, branchName, st01N, todaysDateddmmyy, timeHHMMSS, filePath, attributeNewUser,
 				resourceNewUser);
 
-		Reporter.log(GREEN + GREEN + "The process of adding a multi role user is complete.", true);
+		Reporter.log("The process of adding a multi role user is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -932,7 +932,7 @@ public class A_testClassCreate extends b_baseClass {
 		users.AddUersBasicDetail(driver, branchName, todaysDate, timeHHMMSS, filePath, "SR");
 		users.addStataionUser(driver, branchName, st01N, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of adding a station user is complete.", true);
+		Reporter.log("The process of adding a station user is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -945,7 +945,7 @@ public class A_testClassCreate extends b_baseClass {
 		users.addAppUser(driver, branchName, st01N, todaysDateddmmyy, timeHHMMSS, filePath, attributeNewUser,
 				resourceNewUser);
 
-		Reporter.log(GREEN + GREEN + "The process of adding an App user is complete.", true);
+		Reporter.log("The process of adding an App user is complete.", true);
 		Reporter.log(" ", true);
 	}
 
@@ -957,7 +957,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of sending message to chat group by firefighter has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByFireFighter(driver, ChatGroupByFireFighterMS);
-		Reporter.log(GREEN + GREEN + "The process of sending message to chat group by firefighter is complete.", true);
+		Reporter.log("The process of sending message to chat group by firefighter is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -971,7 +971,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of sending message to chat group by alarm loop has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByAlarmLoop(driver, ChatGroupByAlarmLoopMS);
-		Reporter.log(GREEN + GREEN + "The process of sending message to chat group by alarm loop is complete.", true);
+		Reporter.log("The process of sending message to chat group by alarm loop is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -985,7 +985,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of sending message to chat group by resource has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByResource(driver, ChatGroupByResourceMS);
-		Reporter.log(GREEN + GREEN + "The process of sending message to chat group by resource is complete.", true);
+		Reporter.log("The process of sending message to chat group by resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -999,7 +999,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of sending message to chat group by attribute has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.sendMessageToChatGroupCreatedByAttribute(driver, ChatGroupByAttributeMS);
-		Reporter.log(GREEN + GREEN + "The process of sending message to chat group by attribute is complete.", true);
+		Reporter.log("The process of sending message to chat group by attribute is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1014,7 +1014,7 @@ public class A_testClassCreate extends b_baseClass {
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByFireFighterMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01FF1, st02FF1,
 				filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating chat group by firefighter is complete.", true);
+		Reporter.log("The process of creating chat group by firefighter is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1029,7 +1029,7 @@ public class A_testClassCreate extends b_baseClass {
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByAlarmLoopsMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01Al1, st02Al1,
 				filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating chat group by alarm loop is complete.", true);
+		Reporter.log("The process of creating chat group by alarm loop is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1043,7 +1043,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating chat group by resource has started.", true);
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByResourceMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating chat group by resource is complete.", true);
+		Reporter.log("The process of creating chat group by resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1058,7 +1058,7 @@ public class A_testClassCreate extends b_baseClass {
 		chatGroups.commonForChatGroup(driver, branchName);
 		chatGroups.createChatFroupByAttributeMS(driver, st01N, st02N, todaysDate, timeHHMMSS, st01A1, st02A1, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating chat group by attribute is complete.", true);
+		Reporter.log("The process of creating chat group by attribute is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1078,7 +1078,7 @@ public class A_testClassCreate extends b_baseClass {
 		at.commonAlarmTemplate(driver, branchName);
 		at.TCAlarmTemplateCheckingValidation(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01A1,
 				st02A1, filePath);
-		Reporter.log(GREEN + GREEN + "The process of checking Alarm template validation is complete.", true);
+		Reporter.log("The process of checking Alarm template validation is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1093,7 +1093,7 @@ public class A_testClassCreate extends b_baseClass {
 		al.commonAlarmLoop(driver, branchName);
 		al.TCcreateNewAlarmLoop(driver, st02N, st01N, todaysDate, timeHHMMSS, st01R1, st02R1, st02V1, st01V1, st01FF1,
 				st02FF1);
-		Reporter.log(GREEN + GREEN + "The process of checking validation for alarm loop is complete.", true);
+		Reporter.log("The process of checking validation for alarm loop is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1108,7 +1108,7 @@ public class A_testClassCreate extends b_baseClass {
 		ar.commonResource(driver, branchName);
 		ar.TCResourceValidationChecking(driver, st02N, st01N, todaysDate, timeHHMMSS, st02V1, st01V1, st01FF1, st02FF1,
 				filePath);
-		Reporter.log(GREEN + GREEN + "The process of checking validation for alarm resource is complete.", true);
+		Reporter.log("The process of checking validation for alarm resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1141,7 +1141,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.TCManualAlarmMSCheckingValidation(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1);
 
-		Reporter.log(GREEN + GREEN + "The process of checking validation for the Alarm has been completed.", true);
+		Reporter.log("The process of checking validation for the Alarm has been completed.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1205,7 +1205,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process for creating event category  has been initiated..", true);
 		cl.common_calendar(driver, branchName);
 		cl.createEventCategory(driver, todaysDate, timeHHMMSS);
-		Reporter.log(GREEN + GREEN + "The process for ccreating event category has been completed successfully.", true);
+		Reporter.log("The process for ccreating event category has been completed successfully.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1222,7 +1222,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.common_calendar(driver, branchName);
 		cl.createCalendarEventByStationsMS(driver, st01N, st02N, todaysDate, timeHHMMSS);
 		Reporter.log(
-				GREEN + GREEN + "The process for creating calendar event by stations has been completed successfully.",
+				"The process for creating calendar event by stations has been completed successfully.",
 				true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
@@ -1270,7 +1270,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.createCalendarEventByResource(driver, st01N, todaysDate, timeHHMMSS, timeAfter1Hrs5MinHH,
 				timeAfter1Hrs5MinMM, timeAfter1Hrs20MinHH, timeAfter1Hrs20MinMM, st01R1);
 		Reporter.log(
-				GREEN + GREEN + "The process for creating calendar event by Resource has been completed successfully.",
+				"The process for creating calendar event by Resource has been completed successfully.",
 				true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
@@ -1293,7 +1293,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.createCalendarEventByAttribute(driver, st01N, todaysDate, timeHHMMSS, timeAfter5MinHH, timeAfter5MinMM,
 				timeAfter20MinHH, timeAfter20MinMM, st01A1);
 		Reporter.log(
-				GREEN + GREEN + "The process for creating calendar event by attribute has been completed successfully.",
+				"The process for creating calendar event by attribute has been completed successfully.",
 				true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
@@ -1569,7 +1569,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 
 		ma.manualAlarmByNewEscResource(driver, st01N, todaysDate, timeHHMMSS, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating nmanual alarm by new escalation resource is complete.",
+		Reporter.log("The process of creating nmanual alarm by new escalation resource is complete.",
 				true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
@@ -1584,7 +1584,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating new escaltion resource is started.", true);
 		ar.commonResource(driver, branchName);
 		ar.createNewEscalationResource(driver, st01N, todaysDate, timeHHMMSS, St1V3, st01FF2, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating new escaltion resource is complete.", true);
+		Reporter.log("The process of creating new escaltion resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1598,7 +1598,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating new alarm escaltion is started.", true);
 		ae.alarmEscaltionComman(driver, branchName);
 		ae.createNewAlarmEscalation(driver, st01N, NewResourceEsc, branchName);
-		Reporter.log(GREEN + GREEN + "The process of creating new aalarm escaltion is complete.", true);
+		Reporter.log("The process of creating new aalarm escaltion is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1613,7 +1613,7 @@ public class A_testClassCreate extends b_baseClass {
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByFireFighter(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01FF1,
 				st02FF1);
-		Reporter.log(GREEN + GREEN + "The process of creating new alarm template by fire fighter is complete.", true);
+		Reporter.log("The process of creating new alarm template by fire fighter is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1627,7 +1627,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating new alarm template by resource is started.", true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByResource(driver, todaysDate, timeHHMMSS, st02N, st01N, st01R1, st02R1);
-		Reporter.log(GREEN + GREEN + "The process of creating new alarm template by resource is complete.", true);
+		Reporter.log("The process of creating new alarm template by resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1642,7 +1642,7 @@ public class A_testClassCreate extends b_baseClass {
 		at.commonAlarmTemplate(driver, branchName);
 		at.createNewAlarmTemplateByAttribute(driver, todaysDate, timeHHMMSS, st02N, st01N, st01V1, st02V1, st01A1,
 				st02A1, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating new alarm template by attribute is complete.", true);
+		Reporter.log("The process of creating new alarm template by attribute is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1656,7 +1656,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating new alarm loop is started.", true);
 		al.commonAlarmLoop(driver, branchName);
 		al.createNewAlarmLoop(driver, st02N, st01N, todaysDate, timeHHMMSS, st01R1, st02R1);
-		Reporter.log(GREEN + GREEN + "The process of creating new alarm loop is is complete.", true);
+		Reporter.log("The process of creating new alarm loop is is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1670,7 +1670,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating new alarm resource is started.", true);
 		ar.commonResource(driver, branchName);
 		ar.createNewResource(driver, st02N, st01N, todaysDate, timeHHMMSS, st02V1, st01V1, st01FF1, st02FF1, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating new alarm resource is complete.", true);
+		Reporter.log("The process of creating new alarm resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1684,7 +1684,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of send message to manual alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToManualAlarmUser(driver, ManualAlarmNameForChat, todaysDate, timeHHMMSS, branchName);
-		Reporter.log(GREEN + GREEN + "The process of send message to manual alarm user is complete.", true);
+		Reporter.log("The process of send message to manual alarm user is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1698,7 +1698,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of send message to old api alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToOldApiAlarmUser(driver, AlarmNameForChatOlddApi, branchName);
-		Reporter.log(GREEN + GREEN + "The process of send message to old api alarm user is complete.", true);
+		Reporter.log("The process of send message to old api alarm user is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1712,7 +1712,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of send message to new api alarm user is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToNewApiAlarmUser(driver, AlarmNameForChatNewdApi, branchName);
-		Reporter.log(GREEN + GREEN + "The process of send message to new api alarm user is complete.", true);
+		Reporter.log("The process of send message to new api alarm user is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1726,7 +1726,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of checking extend alarm functionality  is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckAlarmExtendFunctionalityNewApi(driver, st01N, AlarmNameForChatNewdApi, branchName);
-		Reporter.log(GREEN + GREEN + "The process ofchecking extend alarm functionality is complete.", true);
+		Reporter.log("The process ofchecking extend alarm functionality is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1741,7 +1741,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckManualAlarmEscalationFunctionalityForMultuStation(driver, manualAlarmNameForEsclationAlarm, st01N,
 				branchName);
-		Reporter.log(GREEN + GREEN + "The process of checking escaltion for manual alarm is complete.", true);
+		Reporter.log("The process of checking escaltion for manual alarm is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1755,7 +1755,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of checking escaltion for api alarm is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.CheckApiAlarmEscalationFunctionality(driver, apiAlarmNameForEsclationAlarm, branchName);
-		Reporter.log(GREEN + GREEN + "The process of checking escaltion for api alarm is complete.", true);
+		Reporter.log("The process of checking escaltion for api alarm is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1775,7 +1775,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.sendMessageToApiEsclationAlarm(driver, apiAlarmNameForEsclationAlarm, attachFiles);
-		Reporter.log(GREEN + GREEN + "The process of send message to escalation alarm user is complete.", true);
+		Reporter.log("The process of send message to escalation alarm user is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1809,7 +1809,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualaByAttributeSingleStation(driver, st01N, todaysDate, timeHHMMSS, st01V1, st01V2, st01A1, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by attribute is complete.", true);
+		Reporter.log("The process of creating a manual alarm by attribute is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1844,7 +1844,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByResourceMsHP(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by resource-HP is complete.", true);
+		Reporter.log("The process of creating a manual alarm by resource-HP is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1859,7 +1859,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByResourceMsLP(driver, st01N, st02N, todaysDate, timeHHMMSS, st01R1, st02R1, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by esource-LP is complete.", true);
+		Reporter.log("The process of creating a manual alarm by esource-LP is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1874,7 +1874,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByOldEsclationTemplateFromSt02ToSt01(driver, st02EscSt01t1, TemplateAlarmTitle, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by template is complete.", true);
+		Reporter.log("The process of creating a manual alarm by template is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1888,7 +1888,7 @@ public class A_testClassCreate extends b_baseClass {
 		Reporter.log("The process of creating a manual alarm by new resource  is started.", true);
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.manualAlarmByNewREsource(driver, st01N, todaysDate, timeHHMMSS, filePath);
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by new resource is complete.", true);
+		Reporter.log("The process of creating a manual alarm by new resource is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -1903,7 +1903,7 @@ public class A_testClassCreate extends b_baseClass {
 //		ma.commonForManualAlarm(driver, deptN, branchName);
 //		ma.manualAlarmByNewTemplate (driver, st02t1);
 //
-//		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by new template is complete.", true);
+//		Reporter.log("The process of creating a manual alarm by new template is complete.", true);
 //		Reporter.log(" ", true);
 //		Thread.sleep(3000);
 //
@@ -1955,7 +1955,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.manualAlarmByUersMs(driver, st01N, st02N, todaysDate, timeHHMMSS, st01V1, st01V2, st02V1, st01FF1, st01FF2,
 				st02FF1, filePath);
 
-		Reporter.log(GREEN + GREEN + "The process of creating a manual alarm by firefighter is complete.", true);
+		Reporter.log("The process of creating a manual alarm by firefighter is complete.", true);
 		Reporter.log(" ", true);
 		Thread.sleep(3000);
 
@@ -2363,7 +2363,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void nextStage()
 
 	{
-		System.out.println(GREEN + GREEN + ">>>>>The next stage has started.<<<<<" + GREEN + GREEN);
+		System.out.println(">>>>>The next stage has started.<<<<<" + GREEN + GREEN);
 
 	}
 
@@ -2371,20 +2371,23 @@ public class A_testClassCreate extends b_baseClass {
 	public void backToHomePage2(ITestResult result) throws Throwable {
 
 		Thread.sleep(2000);
-
-//		System.out.println("method end");
-
+		
 		if (result.getStatus() == ITestResult.FAILURE) {
-			takeScreenshot(driver, todaysDate + "_" + timeHHMMSS + "_" + result.getName());
-			System.out.println(RED + RED + "Test Failed");
 
+		    System.out.println(RED+RED + "TEST FAILED: " + result.getName());
+
+		} else if (result.getStatus() == ITestResult.SUCCESS) {
+
+		    System.out.println(GREEN+GREEN + "TEST PASSED: " + result.getName());
+
+		} else if (result.getStatus() == ITestResult.SKIP) {
+
+		    System.out.println(RED+"TEST SKIPPED: " + result.getName());
 		}
 
-//		System.out.println(">>> " + result.getName());
-//
-//		Thread.sleep(4000);
-//
-//		hp.backToHomePage(driver, branchName);
+		hp.backToHomePage(driver, branchName);
+		
+		Thread.sleep(2000);
 
 	}
 
