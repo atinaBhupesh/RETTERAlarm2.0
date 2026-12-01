@@ -9,9 +9,9 @@
           <include name="BeforeSuite"/>
           <include name="backToHomePage2"/>
           <include name="BeforeTest"/>
-          <include name="checkAlarmDisplayedOnMonitors"/>
           <include name="backToHomePage"/>
           <include name="logOut"/>
+          <include name="checkAlarmDisplayedOnMonitors"/>
           <include name="AfterSute"/>
           <include name="createObject"/>
         </methods>

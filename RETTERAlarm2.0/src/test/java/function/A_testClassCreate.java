@@ -212,6 +212,18 @@ public class A_testClassCreate extends b_baseClass {
 		
 
 	}
+	
+	@Test
+	public void verifyAlarmClosedByAIP() throws Throwable {
+		List<String> alarmName=  Arrays.asList(oldCloedAlarmName, NewClosedAlarmName);
+
+		Reporter.log("The process of verifying AlarmClosed By AIP has started.", true);
+		ma.commonForManualAlarm(driver, deptN, branchName);
+		ma.verifyAlarmClosedByAIP(driver,  alarmName);
+		Reporter.log("The process of verifying AlarmClosed By AIP is complete.", true);
+
+		
+	}
 
 	@Test
 	public void updateAttribute() throws Throwable {

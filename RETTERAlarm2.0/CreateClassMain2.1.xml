@@ -6,14 +6,14 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-				
-					<include name="verifyAllApiAlarmsCretaed" />
-				
+				<include name="verifyAlarmClosedByAIP" />
+				<include name="verifyAllApiAlarmsCretaed" />
+
 				<include name="checkAlarmDisplayedOnMonitors" />
-				
+
 				<include name="verifyingAllTestAlarmAfterCronRun" />
 				<include name="verifyAvailabilityRequestCreatedAfterCronExecution" />
-			
+
 
 				<include name="nextStage" />
 

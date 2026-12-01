@@ -163,6 +163,14 @@ public class b_baseClass {
 	String activeAlarmObjectText;
 	String activeAlarmAnnotationText;
 	String newAttribute;
+	
+	String oldCloedAlarmName;
+	String NewClosedAlarmName;
+	
+	
+	
+	
+	
 
 	String infoDocx5MbFile;
 	String infoPdf5MbFile;
@@ -535,6 +543,9 @@ public class b_baseClass {
 		activeAlarmObjectText = sheet.getRow(106).getCell(1).getStringCellValue();
 		activeAlarmAnnotationText = sheet.getRow(107).getCell(1).getStringCellValue();
 		newAttribute = sheet.getRow(108).getCell(1).getStringCellValue();
+		 oldCloedAlarmName= sheet.getRow(109).getCell(1).getStringCellValue();
+		 NewClosedAlarmName= sheet.getRow(110).getCell(1).getStringCellValue();;
+		
 
 	}
 

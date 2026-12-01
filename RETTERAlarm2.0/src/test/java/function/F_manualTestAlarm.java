@@ -469,7 +469,6 @@ public class F_manualTestAlarm extends b_baseClass {
 	private WebElement nodata;
 	@FindBy(xpath = "(//dx-button[@type=\"success\"])[1]")
 	private WebElement alarmStatus2;
-	// @FindBy(xpath="")private WebElement ;
 
 	// @FindBy(xpath="")private WebElement ;
 	// @FindBy(xpath="")private WebElement ;
@@ -497,6 +496,39 @@ public class F_manualTestAlarm extends b_baseClass {
 	public F_manualTestAlarm(WebDriver driver) {
 
 		PageFactory.initElements(driver, this);
+	}
+
+	public void verifyAlarmClosedByAIP(WebDriver driver, List<String> alarmName) throws Throwable {
+
+		Actions act = new Actions(driver);
+
+		for (int i = 0; i < alarmName.size(); i++) {
+
+			refreshFilter.click();
+			Thread.sleep(2000);
+
+			titleSearch.click();
+			Thread.sleep(2000);
+
+			titleSearchField.click();
+			Thread.sleep(2000);
+			String alarmName1 = alarmName.get(i);
+
+			act.sendKeys(alarmName1).perform();
+			Thread.sleep(1000);
+
+			titleSearchFieldOk.click();
+			Thread.sleep(3000);
+			String alarmStatus = alarmStatus2.getText().trim();
+
+			if (alarmStatus.equalsIgnoreCase("CLOSED")) {
+				System.out.println(GREEN + "Alarm-" + alarmName1 + " is Closed by API.");
+			} else if (alarmStatus.equalsIgnoreCase("ACTIVE")) {
+				System.out.println(RED + "Alarm-" + alarmName1 + " is still Active.");
+			}
+
+		}
+
 	}
 
 	public void getAlarmDetailsFromWeb(WebDriver driver, String filePath) throws Throwable {
@@ -3297,7 +3329,7 @@ public class F_manualTestAlarm extends b_baseClass {
 		titleSearchFieldOk.click();
 		Thread.sleep(5000);
 
-		 String alarmststus= alarmStatus2.getText();
+		String alarmststus = alarmStatus2.getText();
 		if (alarmststus.equalsIgnoreCase("Closed")) {
 
 			System.out.println(RED + "Alarm not active");
@@ -3317,7 +3349,6 @@ public class F_manualTestAlarm extends b_baseClass {
 			// Open chat
 			alarmChat.click();
 			Thread.sleep(1000);
-
 
 			Thread.sleep(2000);
 			textarea.click();
@@ -3341,12 +3372,10 @@ public class F_manualTestAlarm extends b_baseClass {
 			System.out.println(GREEN + messageText + " sent successfuly ");
 			Thread.sleep(1000);
 
-			
-
 		}
 
 		else {
-			
+
 			refreshFilter.click();
 			System.out.println(RED + "chat option not found.");
 		}
@@ -3854,18 +3883,16 @@ public class F_manualTestAlarm extends b_baseClass {
 		Thread.sleep(5000);
 
 		int z = buttonCount.size();
-		
-		 String alarmststus= alarmStatus2.getText();
+
+		String alarmststus = alarmStatus2.getText();
 		if (alarmststus.equalsIgnoreCase("Closed")) {
 			refreshFilter.click();
 			System.out.println(RED + "chat option not found.");
 			verifyConditions();
-	
-		
+
 		}
-		
-		else 
-		 {
+
+		else {
 
 			act.moveToElement(action).click().perform();
 
@@ -3975,7 +4002,7 @@ public class F_manualTestAlarm extends b_baseClass {
 //			Assert.assertTrue(messageText.contains(expTextmessage), RED + "Message not sent.");
 
 			if (!messageText.contains(expTextmessage)) {
-				System.out.println(RED+expTextmessage);
+				System.out.println(RED + expTextmessage);
 				verifyConditions();
 
 //				Assert.fail(RED + "Message not sent.");
@@ -3985,8 +4012,6 @@ public class F_manualTestAlarm extends b_baseClass {
 			Thread.sleep(1000);
 
 		}
-
-		
 
 		Thread.sleep(2000);
 
@@ -4010,7 +4035,7 @@ public class F_manualTestAlarm extends b_baseClass {
 		titleSearchFieldOk.click();
 		Thread.sleep(5000);
 
-		 String alarmststus= alarmStatus2.getText();
+		String alarmststus = alarmStatus2.getText();
 		if (alarmststus.equalsIgnoreCase("Closed")) {
 			System.out.println(RED + "Alarm not active");
 			throw new org.testng.SkipException("Verification condition not met");
@@ -8368,14 +8393,11 @@ public class F_manualTestAlarm extends b_baseClass {
 
 			int count = getDate.size();
 
-			if (count == 0) 
-			{
-				
+			if (count == 0) {
 
 				System.out.println(RED + "Alarm " + title + " not available.");
 
-			} 
-			else {
+			} else {
 
 				String alarmDate1 = getDate1.getText();
 
