@@ -132,6 +132,18 @@
 				<include name="updateAttribute" />
 					
 				<include name="addNewFile" />
+				
+				
+				
+				
+				<include name="verifyAlarmClosedByAIP" />
+				<include name="verifyAllApiAlarmsCretaed" />
+
+				<include name="checkAlarmDisplayedOnMonitors" />
+
+				<include name="verifyingAllTestAlarmAfterCronRun" />
+				<include name="verifyAvailabilityRequestCreatedAfterCronExecution" />
+
 
 			</methods>
 

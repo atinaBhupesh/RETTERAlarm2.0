@@ -5,27 +5,15 @@
     <classes>
       <class name="function.A_testClassDelete">
         <methods>
-          <include name="deleteChatGroups"/>
           <include name="BeforeSuite"/>
-          <include name="deleteCheckList"/>
-          <include name="deleteAlarmTemplate"/>
           <include name="backToHomePage"/>
+          <include name="AfterSute"/>
           <include name="backToHomePage2"/>
           <include name="BeforeTest"/>
-          <include name="deleteAvailabilityRequestFromList"/>
-          <include name="createObject"/>
-          <include name="deleteMonitorUsers"/>
-          <include name="deleteStaions"/>
-          <include name="deleteTestAlarmFromPlaningList"/>
-          <include name="deleteResource"/>
-          <include name="deleteFiles"/>
-          <include name="deleteAlarmEscalation"/>
-          <include name="deleteAttribute"/>
-          <include name="deletedeleteEventCatogery"/>
-          <include name="AfterSute"/>
-          <include name="deleteAlarmLoop"/>
           <include name="logOut"/>
+          <include name="createObject"/>
           <include name="AfterTest"/>
+          <include name="delete_infoEvent"/>
         </methods>
       </class> <!-- function.A_testClassDelete -->
     </classes>

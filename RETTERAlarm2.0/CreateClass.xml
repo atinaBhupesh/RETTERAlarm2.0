@@ -9,7 +9,9 @@
 
 				
 				
-				<include name="verifyAlarmClosedByAIP" />
+			
+		<include name="checkAlarmDisplayedOnMonitors" />
+
 
 					
 			</methods>

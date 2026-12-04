@@ -293,9 +293,9 @@ public class A_testClassCreate extends b_baseClass {
 
 		);
 
-//		mlogin.loginToMonitors(driver,  branchName,  St01M1);
+		mlogin.checkAlarmDisplayedOnMonitors(driver,  branchName,  St01M1, createdAlarmTitles);
 
-		mlogin.checkAlarmDisplayedOnMonitors(driver, branchName, St01M1, createdAlarmTitles);
+
 
 		System.out.println("The process of verifing alarms on monitor login is complete.");
 
@@ -514,7 +514,7 @@ public class A_testClassCreate extends b_baseClass {
 				timeAfter9MinMMG, todaysDayG, tomorrowDayG, dayAfterFourDaysG, timeAfter11MinHHG, timeAfter11MinMMG,
 				filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating availability request for one-time immediate with call, SMS, and email is complete.",
 				true);
 		
@@ -534,7 +534,7 @@ public class A_testClassCreate extends b_baseClass {
 		arequest.verifyAvailabilityRequestCreatedAfterCronExecution(driver, todaysDateG, availabilityRequests);
 
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process of verifying availability request created after cron execution is complete.",
 				true);
 		
@@ -684,7 +684,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.ManualAlarForCheckEscalationAlarmCall(driver, st01N, todaysDate, timeHHMMSS,
 				st01EscalarionResourceCallSmsEmail);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The verification process for direct and fallback calls, SMS, and emails for escalated alarms is complete.",
 				true);
 		
@@ -705,7 +705,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.ManualAlarForCheckExtendAlarmCall(driver, st02N, todaysDate, timeHHMMSS, st02V1, st02A1, st01N, branchName,
 				st01AttributeCallSmsEmail);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The verification process for direct and fallback calls, SMS, and emails for extended alarms is complete.",
 				true);
 		
@@ -749,7 +749,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.testAlarm_Recursive_Monthly_DateyWise_Attribute(driver, st01N, todaysDate, timeAfter15MinHH, imeAfter15MinMM,
 				st01V1, st01V2, todaysDateD, dayName, st01A1, filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm-recursive-monthly date-wise by Attribute for multi-station is complete.",
 				true);
 		
@@ -773,7 +773,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.testAlarm_Recursive_Monthly_DayWise_Attribute(driver, st01N, todaysDate, timeAfter11MinHH, timeAfter11MinMM,
 				st01V1, st01V2, dayCount, dayName, st01A1, filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm-recursive-monthly day-wise by Attribute for multi-station is complete.",
 				true);
 		
@@ -796,7 +796,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.testAlarm_EscaltionCallSmsEmail(driver, st01N, st02N, todaysDate, timeAfter7MinHH, timeAfter7MinMM,
 				st01EscalarionResourceCallSmsEmail);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm to check call and fallback with escalation alarm is complete.",
 				true);
 		
@@ -818,7 +818,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.testAlarm_recursiv_weekly_users(driver, st01N, st02N, todaysDate, timeAfter9MinHH, timeAfter9MinMM, dayName,
 				st01V1, st01V2, st02V1, st01FF1, st01FF2, st02FF1, filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm-recursive-weekly by resource for multi-station is complete.",
 				true);
 		
@@ -842,7 +842,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.testAlarm_recursiv_daily_Resource(driver, st01N, st02N, todaysDate, timeAfter7MinHH, timeAfter7MinMM, st01R1,
 				st02R1, filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm-recursive-daily time by resource for multi-station is complete.",
 				true);
 		
@@ -869,7 +869,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.TestAlarm_OneTime_Resource_CallSmsEmail(driver, st01N, st02N, todaysDate, timeAfter5MinHH, timeAfter5MinMM,
 				st01RCallSms, st02R1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating test alarm-one time by attribute with call, SMS and email for multi-station is complete.",
 				true);
 		
@@ -895,7 +895,7 @@ public class A_testClassCreate extends b_baseClass {
 				st01A1, filePath);
 
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process of creating test alarm-one time by attribute for multi-station is complete.",
 				true);
 		
@@ -1138,7 +1138,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.common_calendar(driver, branchName);
 		cl.TCCalenderEventValidationChecking(driver, st01N, st02N, todaysDate, timeHHMMSS);
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process for checking validation for calendar event has been completed successfully.",
 				true);
 		
@@ -1178,7 +1178,7 @@ public class A_testClassCreate extends b_baseClass {
 		info.TCMonitorInformationValidationChecking(driver, st01N, todaysDate, timeHHMMSS, St01M1, St01M2,
 				timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, branchName);
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process for checking validation for information event has been completed successfully.",
 				true);
 		
@@ -1202,7 +1202,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.TCInfoeventValidationChecking(driver, st01N, st02N, todaysDate, timeHHMMSS, tomorrowDate, branchName);
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process for checking validation for information event has been completed successfully.",
 				true);
 		
@@ -1259,7 +1259,7 @@ public class A_testClassCreate extends b_baseClass {
 		cl.createCalendarEventByFireFughterMS(driver, st01N, st02N, todaysDate, timeHHMMSS, timeAfter5MinHH,
 				timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, st01FF1, st02FF1);
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process for creating calendar event by fire fighters has been completed successfully.",
 				true);
 		
@@ -1327,7 +1327,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.SendMessageTo1DayInformationEventByFireFighter(driver, InfoEventNameForChat, todaysDate, timeHHMMSS,
 				branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for sending messages for full-day Information Events using stations  has been completed successfully.",
 				true);
 		
@@ -1345,7 +1345,7 @@ public class A_testClassCreate extends b_baseClass {
 				true);
 		at.commonAlarmTemplate(driver, branchName);
 		at.createAlarmByNewlyAddedTemplateFromTemplateModule(driver, NewTemplate, todaysDate, timeHHMMSS, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating Alarm By Newly Added Template From Template Module has been completed successfully.",
 				true);
 		
@@ -1370,7 +1370,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.createFullDayInformationEventByStation(driver, st01N, st02N, todaysDate, timeHHMMSS, tomorrowDate,
 				branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new  Information-Event full day using stations has been completed successfully.",
 				true);
 		
@@ -1395,7 +1395,7 @@ public class A_testClassCreate extends b_baseClass {
 		info.create1DayInformationEventByFireFighter(driver, st01N, st02N, tomorrowDate, timeHHMMSS, st01R1, St01M1,
 				St01M2, timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, st01FF1, st02FF1,
 				branchName, filePath);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new Information-Event using fire fighter has been completed successfully.",
 				true);
 		
@@ -1420,7 +1420,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.create1HrInformationEventByResource(driver, st01N, todaysDate, timeHHMMSS, st01R1, St01M1, St01M2,
 				timeAfter1Hrs5MinHH, timeAfter1Hrs5MinMM, timeAfter1Hrs20MinHH, timeAfter1Hrs20MinMM, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new Information-Event using resource has been completed successfully.",
 				true);
 		
@@ -1444,7 +1444,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.create1MinInformationEventByAttribute(driver, st01N, todaysDate, timeHHMMSS, st01A1, St01M1, St01M2,
 				timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new Information-Event using attribute has been completed successfully.",
 				true);
 		
@@ -1466,7 +1466,7 @@ public class A_testClassCreate extends b_baseClass {
 		info.createMonitorInformationByFireFighterForTwoStation(driver, st01N, st02N, todaysDate, timeHHMMSS, st01FF1,
 				St01M1, St01M2, St02M1, timeAfter5MinHH, timeAfter5MinMM, st02FF1, timeAfter20MinHH, timeAfter20MinMM,
 				branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new monitor information using Stations (MS) has been completed successfully.",
 				true);
 		
@@ -1491,7 +1491,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.createMonitorInformationByStations(driver, st01N, todaysDate, timeHHMMSS, St01M1, St01M2, timeAfter5MinHH,
 				timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new monitor information using Stations has been completed successfully.",
 				true);
 		
@@ -1516,7 +1516,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.createMonitorInformationByFireFighter(driver, st01N, todaysDate, timeHHMMSS, st01FF1, St01M1, St01M2,
 				timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new monitor information using Fire Fighters has been completed successfully.",
 				true);
 		
@@ -1540,7 +1540,7 @@ public class A_testClassCreate extends b_baseClass {
 
 		info.createMonitorInformationByResource(driver, st01N, todaysDate, timeHHMMSS, st01R1, St01M1, St01M2,
 				timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, branchName);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new monitor information using Resource has been completed successfully.",
 				true);
 		
@@ -1566,7 +1566,7 @@ public class A_testClassCreate extends b_baseClass {
 		info.createMonitorInformationByAttributeWithAttachments(driver, st01N, todaysDate, timeHHMMSS, st01A1, St01M1,
 				St01M2, timeAfter5MinHH, timeAfter5MinMM, timeAfter20MinHH, timeAfter20MinMM, attachFiles, branchName);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process for creating a new monitor information using attributes has been completed successfully.",
 				true);
 		
@@ -1806,7 +1806,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.manualaByAttributeMSLP(driver, st01N, st02N, todaysDate, timeHHMMSS, st01V1, st01V2, st02V1, st01A1, st02A1,
 				filePath);
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process of creating a low priority multi station manual alarm by attribute is complete.",
 				true);
 		
@@ -1841,7 +1841,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.manualaByAttributeExtend1To01StEscResourceFrom02(driver, st02N, todaysDate, timeHHMMSS, st02V1, st02A1,
 				st01N, branchName, st01R1, filePath);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating a manual alarm by attribute st2 and extend to st1 by resource is complete.",
 				true);
 		
@@ -1933,7 +1933,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.manualAlarmByEscResourceMS(driver, st02N, todaysDate, timeHHMMSS, st02REsc, filePath);
 
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process of creating a manual alarm by escaltion resource-multi station is complete.",
 				true);
 		
@@ -1951,7 +1951,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.manualAlarmByEscResourceSingleStation(driver, st01N, todaysDate, timeHHMMSS, st01REsc, filePath);
 
 		Reporter.log(
-				GREEN + GREEN
+				GREEN 
 						+ "The process of creating a manual alarm by escaltion resource-single station is complete.",
 				true);
 		
@@ -1990,7 +1990,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_daily_userType_time(driver, st01N, st02N, "Attribute", "09", "00", st01V1, st01V2,
 				st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Monthly Test alarm-recursive-daily-Attribute-09:00 Time by resource for multi station is complete.",
 				true);
 		
@@ -2011,7 +2011,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_daily_userType_time(driver, st01N, st02N, "Resource", "09", "05", st01V1, st01V2,
 				st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Monthly Test alarm-recursive-daily-Resource-09:05 Time by resource for multi station is complete.",
 				true);
 		
@@ -2032,7 +2032,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_daily_userType_time(driver, st01N, st02N, "Users", "09", "10", st01V1, st01V2,
 				st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Monthly Test alarm-recursive-daily-Users-09:10 Time by resource for multi station is complete.",
 				true);
 		
@@ -2052,7 +2052,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.Bhupesh_testAlarm_recursiv_daily_userType_time(driver, st01N, st02N, "Resource", "18", "55", st01V1, st01V2,
 				st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Monthly Test alarm-recursive-daily-Resource-18:55 Time by resource for multi station is complete.",
 				true);
 		
@@ -2073,7 +2073,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_weekly_weekDay_userType(driver, st01N, st02N, "Monday", "Attribute", "09", "15",
 				st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating  Test alarm-recursive-weekly-Monday-Attribute by resource-09:15 for multi station is complete.",
 				true);
 		
@@ -2094,7 +2094,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_weekly_weekDay_userType(driver, st01N, st02N, "Wednesday", "Resource", "09", "15",
 				st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating  Test alarm-recursive-weekly-Wednesday-Resource-09:15 for multi station is complete.",
 				true);
 		
@@ -2114,7 +2114,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.commonForManualAlarm(driver, deptN, branchName);
 		ma.Bhupesh_testAlarm_recursiv_weekly_weekDay_userType(driver, st01N, st02N, "Friday", "Users", "09", "15",
 				st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating  Test alarm-recursive-weekly-Friday-Users-09:15 for multi station is complete.",
 				true);
 		
@@ -2135,7 +2135,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Attribute", "Friday",
 				"First", "09", "20", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is complete.",
 				true);
 		
@@ -2156,7 +2156,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Resource", "Friday",
 				"First", "09", "25", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is complete.",
 				true);
 		
@@ -2177,7 +2177,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Users", "Friday",
 				"First", "09", "30", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Resource for multi station is complete.",
 				true);
 		
@@ -2200,7 +2200,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Attribute", "Saturday",
 				"First", "09", "20", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Attribute-09:20 for multi station is complete.",
 				true);
 		
@@ -2221,7 +2221,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Resource", "Saturday",
 				"First", "09", "25", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:25 for multi station is complete.",
 				true);
 		
@@ -2242,7 +2242,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_dayCount_dayName_userType(driver, st01N, st02N, "Users", "Saturday",
 				"First", "09", "30", st01V1, st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-First friday-Resource-09:30 for multi station is complete.",
 				true);
 		
@@ -2263,7 +2263,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_date_userType(driver, st01N, st02N, "Attribute", "01", "09", "35", st01V1,
 				st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Attribute-09:35 for multi station is complete.",
 				true);
 		
@@ -2284,7 +2284,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_date_userType(driver, st01N, st02N, "Resource", "01", "09", "40", st01V1,
 				st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Resource-09:40 for multi station is complete.",
 				true);
 		
@@ -2305,7 +2305,7 @@ public class A_testClassCreate extends b_baseClass {
 		ma.Bhupesh_testAlarm_recursiv_monthly_date_userType(driver, st01N, st02N, "Users", "01", "09", "45", st01V1,
 				st01V2, st02V1, st01A1, st02A1, st01R1, st02R1, st01FF1, st01FF2, st02FF1);
 
-		Reporter.log(GREEN + GREEN
+		Reporter.log(GREEN 
 				+ "The process of creating Test alarm-recursive-montly for 1st date-Users-09:45 for multi station is complete.",
 				true);
 		
@@ -2377,7 +2377,7 @@ public class A_testClassCreate extends b_baseClass {
 	public void nextStage()
 
 	{
-		System.out.println(">>>>>The next stage has started.<<<<<" + GREEN + GREEN);
+		System.out.println(">>>>>The next stage has started.<<<<<" + GREEN );
 
 	}
 

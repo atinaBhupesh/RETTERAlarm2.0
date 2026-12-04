@@ -10,7 +10,8 @@
 			
 			
 		
-				<include name="deleteAttribute" />
+				<include name="deleteCalendarEvent" />
+				<include name="delete_infoEvent" />
 		
 		
 			
