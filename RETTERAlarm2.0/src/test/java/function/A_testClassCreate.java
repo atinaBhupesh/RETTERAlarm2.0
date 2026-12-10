@@ -214,6 +214,38 @@ public class A_testClassCreate extends b_baseClass {
 	}
 	
 	@Test
+	public void deactiveBgTestActiveAlarmsFromPlaningList() throws Throwable
+
+	{
+		
+		Reporter.log("The process of deactivating Test alarms has started.", true);
+		ma.commonForManualAlarm(driver, deptN, branchName);
+		ma.deactiveBgTestActiveAlarmsFromPlaningList ( driver);
+
+//		ma.backToOld();
+
+		Reporter.log( "The process of deactivating Test alarms is complete.", true);
+		
+		Thread.sleep(3000);
+
+	}
+	
+	@Test
+	public void deactiveAllActiveAlarms() throws Throwable
+
+	{
+		
+		Reporter.log("The process of deactivating all active alarms has started.", true);
+		ma.commonForManualAlarm(driver,  deptN,  branchName);
+		ma.deactiveAllActiveAlarms(driver);
+		Reporter.log("The process of deactivating all active alarms is complete.", true);
+
+		
+		Thread.sleep(3000);
+
+	}
+	
+	@Test
 	public void verifyAlarmClosedByAIP() throws Throwable {
 		List<String> alarmName=  Arrays.asList(oldCloedAlarmName, NewClosedAlarmName);
 

@@ -7,17 +7,17 @@
 
 
 			<methods>
-	
-			<include name="deactiveAllActiveAlarms" />
+				<include name="deactiveAllActiveAlarms" />
 			
-			<include name="deactiveBgTestActiveAlarmsFromPlaningList" />
-			
-			
+				<include name="deactiveBgTestActiveAlarmsFromPlaningList" />
+				
+				
+
 			</methods>
 
 
-		</classes>.
-		</test> <!--
+		</classes>
+	</test> <!--
 	Test -->
 </suite> <!--
 delete -->

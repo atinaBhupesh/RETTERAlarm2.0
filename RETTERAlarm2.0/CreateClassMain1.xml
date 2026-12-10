@@ -6,23 +6,24 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-				
+
 				<include name="sendMessageToApiEsclationAlarm" />
 
-				<include name="createMonitorInformationByAttributeWithAttachments" />
+				<include
+					name="createMonitorInformationByAttributeWithAttachments" />
 
 				<include name="importUser" />
 				<include name="updateUser" />
-				 <include name="importEventWith1minReminder"/>
-				 
-				 
-				 <include name="nextStage" />
-				 
+				<include name="importEventWith1minReminder" />
+
+
+				<include name="nextStage" />
+
 				<include name="sendMessageToNewApiAlarmUser" />
 				<include name="sendMessageToOldApiAlarmUser" />
 
 				<include name="testAlarm_OneTime_Attribute" />
-				
+
 				<include name="manualaByAttributeMSLP" />
 
 
@@ -31,7 +32,7 @@
 				<include name="manualAlarmByResourceMsLP" />
 				<include name="manualAlarmByUersMs" />
 
-
+			
 				<include name="manualAlarmByEscResourceSingleStation" />
 				<include name="manualAlarmByEscResourceMs" />
 
@@ -41,7 +42,7 @@
 
 
 				<include name="createNewAlarmTemplateByAttribute" />
-				<include name="createAlarmByNewlyAddedTemplateFromTemplateModule" />
+				<includename="createAlarmByNewlyAddedTemplateFromTemplateModule" />
 
 				<include name="createNewResource" />
 				<include name="manualAlarmByNewREsource" />
@@ -55,9 +56,6 @@
 				<include name="CheckAlarmExtendFunctionalityNewApi" />
 				<include name="CheckApiAlarmEscalationFunctionality" />
 				<include name="CheckManualAlarmEscalationFunctionality" />
-				
-			
-
 
 
 				<include name="nextStage" />

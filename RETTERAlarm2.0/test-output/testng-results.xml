@@ -1,11 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
     </line>
     <line>
       <![CDATA[Logged in user-bhupesh+live_bhdeptuser@atinatechnology.in]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying AlarmClosed By AIP has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying AlarmClosed By AIP is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying all API alarms created has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying all API alarms created is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying all test alarms created after cron run has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying all test alarms created after cron run is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of verifying availability request created after cron execution has started.]]>
+    </line>
+    <line>
+      <![CDATA[[32m✔ [0mThe process of verifying availability request created after cron execution is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of deactivating all active alarms has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of deactivating all active alarms is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[The process of deactivating Test alarms has started.]]>
+    </line>
+    <line>
+      <![CDATA[The process of deactivating Test alarms is complete.]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
     </line>
     <line>
       <![CDATA[ ]]>
@@ -23,42 +80,48 @@
       <![CDATA[Good to see you again.]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-12-04T15:13:31 IST" name="Suite" finished-at="2026-12-04T15:14:36 IST" duration-ms="65586">
+  <suite started-at="2026-12-09T17:47:34 IST" name="Suite" finished-at="2026-12-09T17:55:44 IST" duration-ms="490005">
     <groups>
     </groups>
-    <test started-at="2026-12-04T15:13:31 IST" name="Test" finished-at="2026-12-04T15:14:36 IST" duration-ms="65586">
+    <test started-at="2026-12-09T17:47:34 IST" name="Test" finished-at="2026-12-09T17:55:44 IST" duration-ms="490005">
       <class name="function.A_testClassCreate">
-        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:13:25 IST" name="BeforeSuite" finished-at="2026-12-04T15:13:31 IST" duration-ms="5554" status="PASS">
+        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:47:28 IST" name="BeforeSuite" finished-at="2026-12-09T17:47:34 IST" duration-ms="6235" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeSuite -->
-        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:13:31 IST" name="BeforeTest" finished-at="2026-12-04T15:13:38 IST" duration-ms="7071" status="PASS">
+        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:47:34 IST" name="BeforeTest" finished-at="2026-12-09T17:47:43 IST" duration-ms="8970" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logged in user-bhupesh+live_bhdeptuser@atinatechnology.in]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeTest -->
-        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:13:38 IST" name="createObject" finished-at="2026-12-04T15:13:38 IST" duration-ms="9" status="PASS">
+        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:47:43 IST" name="createObject" finished-at="2026-12-09T17:47:43 IST" duration-ms="6" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createObject -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:13:38 IST" name="backToHomePage" finished-at="2026-12-04T15:13:40 IST" duration-ms="1793" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:47:43 IST" name="backToHomePage" finished-at="2026-12-09T17:47:44 IST" duration-ms="1642" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage -->
-        <test-method signature="checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:13:40 IST" name="checkAlarmDisplayedOnMonitors" finished-at="2026-12-04T15:14:21 IST" duration-ms="41542" status="PASS">
+        <test-method signature="verifyAlarmClosedByAIP()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:47:44 IST" name="verifyAlarmClosedByAIP" finished-at="2026-12-09T17:48:22 IST" duration-ms="37881" status="PASS">
           <reporter-output>
+            <line>
+              <![CDATA[The process of verifying AlarmClosed By AIP has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of verifying AlarmClosed By AIP is complete.]]>
+            </line>
           </reporter-output>
-        </test-method> <!-- checkAlarmDisplayedOnMonitors -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:14:21 IST" name="backToHomePage2" finished-at="2026-12-04T15:14:32 IST" duration-ms="11254" status="PASS">
+        </test-method> <!-- verifyAlarmClosedByAIP -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:48:22 IST" name="backToHomePage2" finished-at="2026-12-09T17:48:34 IST" duration-ms="11256" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=checkAlarmDisplayedOnMonitors status=SUCCESS method=A_testClassCreate.checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@235834f2] output={null}]]]>
+                <![CDATA[[TestResult name=verifyAlarmClosedByAIP status=SUCCESS method=A_testClassCreate.verifyAlarmClosedByAIP()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of verifying AlarmClosed By AIP has started.]]]>
               </value>
             </param>
           </params>
@@ -68,21 +131,205 @@
             </line>
           </reporter-output>
         </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:14:32 IST" name="logOut" finished-at="2026-12-04T15:14:36 IST" duration-ms="3890" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:48:34 IST" name="backToHomePage" finished-at="2026-12-09T17:48:35 IST" duration-ms="1758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="verifyAllApiAlarmsCretaed()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:48:35 IST" name="verifyAllApiAlarmsCretaed" finished-at="2026-12-09T17:50:27 IST" duration-ms="111390" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The process of verifying all API alarms created has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of verifying all API alarms created is complete.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyAllApiAlarmsCretaed -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:50:27 IST" name="backToHomePage2" finished-at="2026-12-09T17:50:39 IST" duration-ms="11993" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAllApiAlarmsCretaed status=SUCCESS method=A_testClassCreate.verifyAllApiAlarmsCretaed()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of verifying all API alarms created has started.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:50:39 IST" name="backToHomePage" finished-at="2026-12-09T17:50:41 IST" duration-ms="2026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:50:41 IST" name="checkAlarmDisplayedOnMonitors" finished-at="2026-12-09T17:51:31 IST" duration-ms="50173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkAlarmDisplayedOnMonitors -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:51:31 IST" name="backToHomePage2" finished-at="2026-12-09T17:51:42 IST" duration-ms="11242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkAlarmDisplayedOnMonitors status=SUCCESS method=A_testClassCreate.checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@4218d6a3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:51:42 IST" name="backToHomePage" finished-at="2026-12-09T17:51:44 IST" duration-ms="1651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="verifyingAllTestAlarmAfterCronRun()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:51:44 IST" name="verifyingAllTestAlarmAfterCronRun" finished-at="2026-12-09T17:52:29 IST" duration-ms="45200" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The process of verifying all test alarms created after cron run has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of verifying all test alarms created after cron run is complete.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyingAllTestAlarmAfterCronRun -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:52:29 IST" name="backToHomePage2" finished-at="2026-12-09T17:52:41 IST" duration-ms="11724" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyingAllTestAlarmAfterCronRun status=SUCCESS method=A_testClassCreate.verifyingAllTestAlarmAfterCronRun()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of verifying all test alarms created after cron run has started.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:52:41 IST" name="backToHomePage" finished-at="2026-12-09T17:52:43 IST" duration-ms="2386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="verifyAvailabilityRequestCreatedAfterCronExecution()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:52:43 IST" name="verifyAvailabilityRequestCreatedAfterCronExecution" finished-at="2026-12-09T17:53:19 IST" duration-ms="35688" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The process of verifying availability request created after cron execution has started.]]>
+            </line>
+            <line>
+              <![CDATA[[32m✔ [0mThe process of verifying availability request created after cron execution is complete.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyAvailabilityRequestCreatedAfterCronExecution -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:53:19 IST" name="backToHomePage2" finished-at="2026-12-09T17:53:30 IST" duration-ms="11159" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAvailabilityRequestCreatedAfterCronExecution status=SUCCESS method=A_testClassCreate.verifyAvailabilityRequestCreatedAfterCronExecution()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of verifying availability request created after cron execution has started.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:53:30 IST" name="backToHomePage" finished-at="2026-12-09T17:53:32 IST" duration-ms="1792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="deactiveAllActiveAlarms()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:53:32 IST" name="deactiveAllActiveAlarms" finished-at="2026-12-09T17:54:12 IST" duration-ms="39819" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The process of deactivating all active alarms has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of deactivating all active alarms is complete.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deactiveAllActiveAlarms -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:54:12 IST" name="backToHomePage2" finished-at="2026-12-09T17:54:23 IST" duration-ms="11214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deactiveAllActiveAlarms status=SUCCESS method=A_testClassCreate.deactiveAllActiveAlarms()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of deactivating all active alarms has started.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:54:23 IST" name="backToHomePage" finished-at="2026-12-09T17:54:24 IST" duration-ms="1636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="deactiveBgTestActiveAlarmsFromPlaningList()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:54:24 IST" name="deactiveBgTestActiveAlarmsFromPlaningList" finished-at="2026-12-09T17:55:16 IST" duration-ms="51239" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The process of deactivating Test alarms has started.]]>
+            </line>
+            <line>
+              <![CDATA[The process of deactivating Test alarms is complete.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deactiveBgTestActiveAlarmsFromPlaningList -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:16 IST" name="backToHomePage2" finished-at="2026-12-09T17:55:27 IST" duration-ms="11325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deactiveBgTestActiveAlarmsFromPlaningList status=SUCCESS method=A_testClassCreate.deactiveBgTestActiveAlarmsFromPlaningList()[pri:0, instance:function.A_testClassCreate@4218d6a3] output=The process of deactivating Test alarms has started.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:27 IST" name="backToHomePage" finished-at="2026-12-09T17:55:29 IST" duration-ms="1710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomePage -->
+        <test-method signature="nextStage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:29 IST" name="nextStage" finished-at="2026-12-09T17:55:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nextStage -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:29 IST" name="backToHomePage2" finished-at="2026-12-09T17:55:40 IST" duration-ms="11206" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=nextStage status=SUCCESS method=A_testClassCreate.nextStage()[pri:0, instance:function.A_testClassCreate@4218d6a3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- backToHomePage2 -->
+        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:40 IST" name="logOut" finished-at="2026-12-09T17:55:44 IST" duration-ms="3869" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logout sucessfully.]]>
             </line>
           </reporter-output>
         </test-method> <!-- logOut -->
-        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:14:36 IST" name="AfterTest" finished-at="2026-12-04T15:14:36 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:44 IST" name="AfterTest" finished-at="2026-12-09T17:55:44 IST" duration-ms="3" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Refresh the URL before successfully closing the browser.]]>
             </line>
           </reporter-output>
         </test-method> <!-- AfterTest -->
-        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassCreate@235834f2]" started-at="2026-12-04T15:14:36 IST" name="AfterSute" finished-at="2026-12-04T15:14:37 IST" duration-ms="335" status="PASS">
+        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-09T17:55:44 IST" name="AfterSute" finished-at="2026-12-09T17:55:44 IST" duration-ms="385" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser close sucessfully.]]>

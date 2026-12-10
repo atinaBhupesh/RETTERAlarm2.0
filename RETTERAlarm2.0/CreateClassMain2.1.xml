@@ -13,6 +13,10 @@
 
 				<include name="verifyingAllTestAlarmAfterCronRun" />
 				<include name="verifyAvailabilityRequestCreatedAfterCronExecution" />
+				
+				<include name="deactiveAllActiveAlarms" />
+			
+				<include name="deactiveBgTestActiveAlarmsFromPlaningList" />
 
 
 				<include name="nextStage" />

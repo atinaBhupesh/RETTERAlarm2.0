@@ -29,7 +29,6 @@
 				<include name="deleteUsers" />
 				<include name="deleteTestAlarmFromAlarmList" />
 				<include name="deleteManualAlarm" />
-				<include name="cloesedAlarmFromMonitor" />
 
 
 			</methods>
