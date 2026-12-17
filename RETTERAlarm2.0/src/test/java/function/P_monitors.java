@@ -142,7 +142,6 @@ public class P_monitors extends b_baseClass {
 	public void addOverviewMonitor (WebDriver driver,String branchName, String deptN, String gtimeHHMMSS, String filePath) throws Throwable
 	{
 		
-		System.out.println("Hello ");
 		Actions act = new Actions (driver);
 		manageMonitors.click();
 		Thread.sleep(2000);

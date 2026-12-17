@@ -42,7 +42,7 @@
 
 
 				<include name="createNewAlarmTemplateByAttribute" />
-				<includename="createAlarmByNewlyAddedTemplateFromTemplateModule" />
+				<include name="createAlarmByNewlyAddedTemplateFromTemplateModule" />
 
 				<include name="createNewResource" />
 				<include name="manualAlarmByNewREsource" />

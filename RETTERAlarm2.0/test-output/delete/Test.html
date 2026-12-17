@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>2/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>16/5/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 08 18:02:47 IST 2026</td>
+<td>Started on:</td><td>Thu Dec 17 13:53:52 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>128 seconds (128461 ms)</td>
+<tr><td>Total time:</td><td>1343 seconds (1343663 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,474 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='function.A_testClassDelete.deleteCalendarEvent()'><b>deleteCalendarEvent</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-628402659" onClick='toggleBox("Output-628402659", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-628402659" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-628402659">
+The process of deleting the calendar event has started.<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;dx-widget dx-button dx-button-mode-text dx-button-normal dx-button-has-icon dx-item dx-buttongroup-item dx-item-content dx-buttongroup-item-content dx-buttongroup-first-item dx-shape-standard dx-scheduler-navigator-previous&quot; role=&quot;button&quot; aria-label=&quot;Previous page&quot;&gt;...&lt;/div&gt; is not clickable at point (749, 168). Other element would receive the click: &lt;div class=&quot;dx-overlay-wrapper dx-loadpanel-wrapper dx-overlay-shader&quot; data-bind=&quot;dxControlsDescendantBindings: true&quot; style=&quot;z-index: 1501; position: absolute; width: 1252px; height: 711.188px; left: 0px; top: 0px; transform: translate(338px, 0px); transition: all; overflow: visible; background-color: transparent;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=159.0.8154.59)
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, clickElement {id=f.9622C2332C4BD07F937EFB47CC0BDB0D.d.DFBD8221AD65962429BE2694668E638F.e.40814}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (6354d7f69f2a2f29c8dffa11c8c1f701)] -&gt; xpath: //div[@aria-label=&apos;Previous page&apos;]]
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.K_calendar.deleteCalendarEvent(K_calendar.java:1210)
+	at function.A_testClassDelete.deleteCalendarEvent(A_testClassDelete.java:391)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace628402659", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace628402659'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;dx-widget dx-button dx-button-mode-text dx-button-normal dx-button-has-icon dx-item dx-buttongroup-item dx-item-content dx-buttongroup-item-content dx-buttongroup-first-item dx-shape-standard dx-scheduler-navigator-previous&quot; role=&quot;button&quot; aria-label=&quot;Previous page&quot;&gt;...&lt;/div&gt; is not clickable at point (749, 168). Other element would receive the click: &lt;div class=&quot;dx-overlay-wrapper dx-loadpanel-wrapper dx-overlay-shader&quot; data-bind=&quot;dxControlsDescendantBindings: true&quot; style=&quot;z-index: 1501; position: absolute; width: 1252px; height: 711.188px; left: 0px; top: 0px; transform: translate(338px, 0px); transition: all; overflow: visible; background-color: transparent;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=159.0.8154.59)
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, clickElement {id=f.9622C2332C4BD07F937EFB47CC0BDB0D.d.DFBD8221AD65962429BE2694668E638F.e.40814}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (6354d7f69f2a2f29c8dffa11c8c1f701)] -&gt; xpath: //div[@aria-label=&apos;Previous page&apos;]]
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.K_calendar.deleteCalendarEvent(K_calendar.java:1210)
+	at function.A_testClassDelete.deleteCalendarEvent(A_testClassDelete.java:391)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>11</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAlarmLoop()'><b>deleteAlarmLoop</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1425202985" onClick='toggleBox("Output-1425202985", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1425202985" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1425202985">
+The process of deleting the alarm loop has started.<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot; ]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//span[text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot; ]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.H_alarmLoop.deleteAlarmLoop(H_alarmLoop.java:459)
+	at function.A_testClassDelete.deleteAlarmLoop(A_testClassDelete.java:406)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1425202985", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1425202985'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot; ]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//span[text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot; ]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.H_alarmLoop.deleteAlarmLoop(H_alarmLoop.java:459)
+	at function.A_testClassDelete.deleteAlarmLoop(A_testClassDelete.java:406)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>38</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteUsers()'><b>deleteUsers</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1320122626" onClick='toggleBox("Output-1320122626", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1320122626" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1320122626">
+The process of deleting users has started.<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, clickElement {id=f.9622C2332C4BD07F937EFB47CC0BDB0D.d.9A0C99ADDCC594762D42371006E4BAB4.e.32895}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (6354d7f69f2a2f29c8dffa11c8c1f701)] -&gt; xpath: //span[@class=&quot;dx-button-text&quot; and text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot;]]
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.N_users.deleteUsers(N_users.java:1271)
+	at function.A_testClassDelete.deleteUsers(A_testClassDelete.java:281)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1320122626", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1320122626'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, clickElement {id=f.9622C2332C4BD07F937EFB47CC0BDB0D.d.9A0C99ADDCC594762D42371006E4BAB4.e.32895}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (6354d7f69f2a2f29c8dffa11c8c1f701)] -&gt; xpath: //span[@class=&quot;dx-button-text&quot; and text()=&quot;Yes, Delete&quot; or text()=&quot;Ja, löschen&quot;]]
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.N_users.deleteUsers(N_users.java:1271)
+	at function.A_testClassDelete.deleteUsers(A_testClassDelete.java:281)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>224</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteTestAlarmFromPlaningList()'><b>deleteTestAlarmFromPlaningList</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1613361828" onClick='toggleBox("Output-1613361828", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1613361828" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1613361828">
+The process of deleting Test alarms has started.<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@aria-label=&quot;Yes, Delete&quot;]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//div[@aria-label=&quot;Yes, Delete&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.F_manualTestAlarm.deleteTestAlarmFromPlaningList(F_manualTestAlarm.java:6571)
+	at function.A_testClassDelete.deleteTestAlarmFromPlaningList(A_testClassDelete.java:457)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1613361828", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1613361828'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@aria-label=&quot;Yes, Delete&quot;]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//div[@aria-label=&quot;Yes, Delete&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.F_manualTestAlarm.deleteTestAlarmFromPlaningList(F_manualTestAlarm.java:6571)
+	at function.A_testClassDelete.deleteTestAlarmFromPlaningList(A_testClassDelete.java:457)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>51</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAlarmTemplate()'><b>deleteAlarmTemplate</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-337295973" onClick='toggleBox("Output-337295973", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-337295973" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-337295973">
+The process of deleting the alarm template has started.<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&quot;Yes, Delete&quot;]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//span[text()=&quot;Yes, Delete&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.I_AlarmTemplate.deleteAlarmTemplate(I_AlarmTemplate.java:1161)
+	at function.A_testClassDelete.deleteAlarmTemplate(A_testClassDelete.java:360)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace337295973", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace337295973'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&quot;Yes, Delete&quot;]&quot;}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6354d7f69f2a2f29c8dffa11c8c1f701, findElement {using=xpath, value=//span[text()=&quot;Yes, Delete&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61408}, goog:processID: 28928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61408/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6354d7f69f2a2f29c8dffa11c8c1f701
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at function.I_AlarmTemplate.deleteAlarmTemplate(I_AlarmTemplate.java:1161)
+	at function.A_testClassDelete.deleteAlarmTemplate(A_testClassDelete.java:360)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>39</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,31 +544,213 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='function.A_testClassDelete.deactiveAllActiveAlarms()'><b>deactiveAllActiveAlarms</b><br>Test class: function.A_testClassDelete<br/>
-<a href="#Output-790432700" onClick='toggleBox("Output-790432700", this, "Show output", "Hide output");'>Show output</a>
+<td title='function.A_testClassDelete.deleteAvailabilityRequestFromHistory()'><b>deleteAvailabilityRequestFromHistory</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1256975947" onClick='toggleBox("Output-1256975947", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-790432700" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-790432700">
-The process of deactivating all active alarms has started.<br/>
-The process of deactivating all active alarms is complete.<br/>
+<a href="#Output-1256975947" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1256975947">
+The process of deleting the Availability Request from History has started.<br/>
+The process of deleting the Availability Request from History is complete.<br/>
 </div>
 </td>
 <td></td>
-<td>40</td>
-<td>function.A_testClassDelete@38c6f217</td></tr>
+<td>26</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
 <tr>
-<td title='function.A_testClassDelete.deactiveBgTestActiveAlarmsFromPlaningList()'><b>deactiveBgTestActiveAlarmsFromPlaningList</b><br>Test class: function.A_testClassDelete<br/>
-<a href="#Output-987255094" onClick='toggleBox("Output-987255094", this, "Show output", "Hide output");'>Show output</a>
+<td title='function.A_testClassDelete.deleteManualAlarm()'><b>deleteManualAlarm</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1562912969" onClick='toggleBox("Output-1562912969", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-987255094" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-987255094">
-The process of deactivating Test alarms has started.<br/>
-The process of deactivating Test alarms is complete.<br/>
+<a href="#Output-1562912969" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1562912969">
+The process of deleting alarms has started.<br/>
+The process of deleting alarms is complete.<br/>
 </div>
 </td>
 <td></td>
-<td>51</td>
-<td>function.A_testClassDelete@38c6f217</td></tr>
+<td>69</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteChatGroups()'><b>deleteChatGroups</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-2094132308" onClick='toggleBox("Output-2094132308", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2094132308" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2094132308">
+The process of deleting chat groups has started.<br/>
+The process of deleting chat groups is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>28</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteMonitorUsers()'><b>deleteMonitorUsers</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-166003331" onClick='toggleBox("Output-166003331", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-166003331" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-166003331">
+The process of deleting monitors has started.<br/>
+The process of deleting monitors is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>22</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteFiles()'><b>deleteFiles</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1053273441" onClick='toggleBox("Output-1053273441", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1053273441" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1053273441">
+The process of delete Files has started.<br/>
+The process of delete Files is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>33</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.delete_infoEvent()'><b>delete_infoEvent</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1726092648" onClick='toggleBox("Output-1726092648", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1726092648" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1726092648">
+The process of deleting information or events has started.<br/>
+The process of deleting information or events is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>32</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAlarmEscalation()'><b>deleteAlarmEscalation</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-659906939" onClick='toggleBox("Output-659906939", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-659906939" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-659906939">
+The process of deleting Alarm Escalation has started.<br/>
+The process of deleting Alarm Escalation is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>22</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteResource()'><b>deleteResource</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-181025925" onClick='toggleBox("Output-181025925", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-181025925" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-181025925">
+The process of deleting the alarm resource has started.<br/>
+The process of deleting the alarm resource is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>38</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteCheckList()'><b>deleteCheckList</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1090885142" onClick='toggleBox("Output-1090885142", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1090885142" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1090885142">
+The process of deleting the Check list has started.<br/>
+The process of deleting the Check list is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteVehicleUsers()'><b>deleteVehicleUsers</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-509522442" onClick='toggleBox("Output-509522442", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-509522442" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-509522442">
+The process of deleting vehicle users has started.<br/>
+The process of deleting vehicle users is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>28</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAvailabilityRequestFromHistoryBhupesh()'><b>deleteAvailabilityRequestFromHistoryBhupesh</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-173321452" onClick='toggleBox("Output-173321452", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-173321452" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-173321452">
+The process of deleting the Availability Request from History has started.<br/>
+The process of deleting the Availability Request from History is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>28</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAttribute()'><b>deleteAttribute</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-2069016970" onClick='toggleBox("Output-2069016970", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2069016970" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2069016970">
+The process of delete  Attribute has started.<br/>
+The process of delete Attribute is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>38</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteStaions()'><b>deleteStaions</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-282691904" onClick='toggleBox("Output-282691904", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-282691904" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-282691904">
+The process of deleting stations has started.<br/>
+The process of deleting stations is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>26</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteAvailabilityRequestFromList()'><b>deleteAvailabilityRequestFromList</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-2069545799" onClick='toggleBox("Output-2069545799", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2069545799" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2069545799">
+The process of deleting the Availability Request from List has started.<br/>
+The process of deleting the Availability Request from List is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>176</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deletedeleteEventCatogery()'><b>deletedeleteEventCatogery</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-920033195" onClick='toggleBox("Output-920033195", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-920033195" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-920033195">
+The process of deleting the event category has started.<br/>
+The process of deleting the event category is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>33</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
+<tr>
+<td title='function.A_testClassDelete.deleteBhupeshTestAlarmFromAlarmList()'><b>deleteBhupeshTestAlarmFromAlarmList</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-565847109" onClick='toggleBox("Output-565847109", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-565847109" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-565847109">
+The process of deleting monthly test alarms has started.<br/>
+The process of deleting monthly test alarms is complete.<br/>
+</div>
+</td>
+<td></td>
+<td>65</td>
+<td>function.A_testClassDelete@478190fc</td></tr>
 </table><p>
 </body>
 </html>

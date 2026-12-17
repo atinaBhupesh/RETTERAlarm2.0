@@ -10,10 +10,9 @@
 			
 			
 		
-			<include name="deleteChatGroups" />
 		
 		
-			
+				<include name="deleteAvailabilityRequestFromHistoryBhupesh" />
 			
 			</methods>
 

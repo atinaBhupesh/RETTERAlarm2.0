@@ -145,8 +145,10 @@ public class S_AvailabilityRequest extends b_baseClass {
 	@FindBy(xpath = "//input[@id=\"multiple_to_time\"]")
 	private WebElement ARMultiToTime;
 
-	@FindBy(xpath = "//td[contains(text(),\"BG-AR\") or contains (text(),\"BHUPESH\")]")
+	@FindBy(xpath = "//td[contains(text(),\"BG-AR\") or contains (text(),\"Bhupesh\")or contains (text(),\"Bhupesh\")]")
 	private List<WebElement> availableBGARRequestInHistory;
+	
+
 	@FindBy(xpath = "//select[@name=\"weekendHistoryTable_length\"]")
 	private WebElement countOnPage;
 	@FindBy(xpath = "//select[@name=\"example1_length\"]")
@@ -583,7 +585,7 @@ public class S_AvailabilityRequest extends b_baseClass {
 		wb.close();
 
 	}
-
+	
 	public void deleteAvailabilityRequestFromList(WebDriver driver) throws Throwable {
 
 //		int z = availableDataCount.size();
@@ -644,6 +646,71 @@ public class S_AvailabilityRequest extends b_baseClass {
 
 		System.out.println("Total-" + count + " Availability request delete from planning list");
 	}
+	
+	public void deleteAvailabilityRequestFromHistoryBhupesh(WebDriver driver) throws Throwable {
+
+		Actions act = new Actions(driver);
+
+		availabilityRequest.click();
+		Thread.sleep(2000);
+		availabilityRequestHistory.click();
+		Thread.sleep(2000);
+
+		Select se = new Select(countOnPage);
+		se.selectByVisibleText("100");
+
+		searFieldHistory.click();
+
+//		act.sendKeys("BG-AR").perform();
+		act.sendKeys("BHUPESH").perform();
+		Thread.sleep(500);
+		searchButton.click();
+		Thread.sleep(5000);
+		int count = 0;
+		int ARcount = availableBGARRequestInHistory.size();
+		System.out.println("Total-" + ARcount + " request available for delete");
+		searFieldHistory.clear();
+
+		if (ARcount == 0) {
+			System.out.println("No availability reqest for delete ");
+
+		}
+
+		else {
+
+			for (int i = 1; i <= ARcount; i++) {
+
+				WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
+
+				if (wait.until(ExpectedConditions.or(ExpectedConditions.visibilityOf(deleteAvailbilityRequest),
+						ExpectedConditions.invisibilityOf(deleteAvailbilityRequest))) != null
+						&& deleteAvailbilityRequest.isDisplayed()) {
+				}
+
+				Thread.sleep(500);
+				searFieldHistory.click();
+				act.sendKeys("BHUPESH").perform();
+				Thread.sleep(500);
+				searchButton.click();
+				Thread.sleep(5000);
+
+				deleteAvailbilityRequest.click();
+				Thread.sleep(5000);
+				deleteAvailbiliHistoryYes.click();
+				Thread.sleep(4000);
+				System.out.println(
+						"Availability request number-" + i + " deleted sucessfully from histry-testing branch.");
+
+				count++;
+
+			}
+
+		}
+
+		System.out.println("Total-" + count + " Availability request delete from history");
+
+	}
+	
 
 	public void deleteAvailabilityRequestFromHistory(WebDriver driver) throws Throwable {
 

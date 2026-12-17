@@ -171,6 +171,21 @@ public class A_testClassDelete extends b_baseClass {
 	
 	
 	@Test
+	public void deleteAvailabilityRequestFromHistoryBhupesh() throws Throwable
+
+	{
+		
+		Reporter.log("The process of deleting the Availability Request from History has started.", true);
+		arequest.deleteAvailabilityRequestFromHistoryBhupesh( driver);
+
+		Reporter.log( "The process of deleting the Availability Request from History is complete.", true);
+		
+		Thread.sleep(3000);
+
+	}
+	
+	
+	@Test
 	public void deleteAvailabilityRequestFromList() throws Throwable
 
 	{

@@ -9,10 +9,12 @@
 			<methods>
 				<include name="deleteManualAlarm" />
 				<include name="deleteTestAlarmFromAlarmList" />
+				<include name="deleteBhupeshTestAlarmFromAlarmList" />
 				<include name="deleteUsers" />
 				<include name="deleteVehicleUsers" />
 				<include name="deleteCalendarEvent" />
 				<include name="delete_infoEvent" />
+				<include name="deleteAvailabilityRequestFromHistoryBhupesh" />
 				<include name="deleteAvailabilityRequestFromHistory" />
 				<include name="deleteAvailabilityRequestFromList" />
 				<include name="deleteResource" />
@@ -29,8 +31,7 @@
 				<include name="deleteCheckList" />
 				<include name="deleteAttribute" />
 				<include name="deleteFiles" />
-				
-				
+
 
 			</methods>
 

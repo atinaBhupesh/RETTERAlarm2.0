@@ -6,7 +6,7 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-<include name="deleteChatGroups" />
+	<include name="addAppUser" />
 					
 			</methods>
 

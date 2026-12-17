@@ -5,14 +5,20 @@
     <classes>
       <class name="function.A_testClassCreate">
         <methods>
-          <include name="AfterTest"/>
-          <include name="BeforeSuite"/>
-          <include name="backToHomePage2"/>
-          <include name="BeforeTest"/>
-          <include name="backToHomePage"/>
+          <include name="verifyAvailabilityRequestCreatedAfterCronExecution"/>
+          <include name="verifyAllApiAlarmsCretaed"/>
           <include name="logOut"/>
           <include name="checkAlarmDisplayedOnMonitors"/>
           <include name="AfterSute"/>
+          <include name="AfterTest"/>
+          <include name="verifyingAllTestAlarmAfterCronRun"/>
+          <include name="BeforeSuite"/>
+          <include name="deactiveAllActiveAlarms"/>
+          <include name="backToHomePage2"/>
+          <include name="BeforeTest"/>
+          <include name="deactiveBgTestActiveAlarmsFromPlaningList"/>
+          <include name="backToHomePage"/>
+          <include name="nextStage"/>
           <include name="createObject"/>
         </methods>
       </class> <!-- function.A_testClassCreate -->
