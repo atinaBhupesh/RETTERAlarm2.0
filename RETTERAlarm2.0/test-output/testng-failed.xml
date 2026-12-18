@@ -5,13 +5,9 @@
     <classes>
       <class name="function.A_testClassDelete">
         <methods>
-          <include name="deleteCalendarEvent"/>
-          <include name="deleteTestAlarmFromPlaningList"/>
           <include name="BeforeSuite"/>
-          <include name="deleteUsers"/>
-          <include name="deleteAlarmTemplate"/>
+          <include name="deleteAvailabilityRequestFromHistoryBhupesh"/>
           <include name="backToHomePage"/>
-          <include name="deleteAlarmLoop"/>
           <include name="AfterSute"/>
           <include name="backToHomePage2"/>
           <include name="BeforeTest"/>

@@ -6,7 +6,8 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-	<include name="addAppUser" />
+			<include name="deleteAvailabilityRequestFromHistory" />
+				<include name="deleteAvailabilityRequestFromList" />
 					
 			</methods>
 
