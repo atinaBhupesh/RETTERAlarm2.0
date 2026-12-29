@@ -39,11 +39,7 @@
 				<include name="SendMessageTo1DayInformationEventByFireFighter" />
 
 
-				<include name="createCalendarEventByAttribute" />
-				<include name="createCalendarEventByResource" />
-				<include name="createCalendarEventByFireFughterMS" />
-				<include name="createCalendarEventByStationsMS" />
-
+				
 
 				<include name="nextStage" />
 

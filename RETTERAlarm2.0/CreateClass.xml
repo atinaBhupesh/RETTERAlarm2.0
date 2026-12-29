@@ -6,8 +6,12 @@
 			<class name="function.A_testClassCreate" />
 
 			<methods>
-			<include name="deleteAvailabilityRequestFromHistory" />
-				<include name="deleteAvailabilityRequestFromList" />
+			
+			
+
+				<include name="checkAlarmDisplayedOnMonitors" />
+				
+				
 					
 			</methods>
 

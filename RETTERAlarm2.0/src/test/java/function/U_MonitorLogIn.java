@@ -49,10 +49,11 @@ public class U_MonitorLogIn extends b_baseClass {
 	private WebElement nightModeToggle;
 	@FindBy(xpath = "//div[@class=\"time-box\"]")
 	private WebElement timePanel;
-	
+
 	@FindBy(xpath = "(//div[@class=\"side-right form-check form-switch\"])[11]")
 	private List<WebElement> nightModeToggleWE;
-	// @FindBy(xpath="")private WebElement ;
+	@FindBy(xpath = "(//strong[@_ngcontent-ng-c4015216518])[1]")
+	private WebElement userResponce;
 	// @FindBy(xpath="")private WebElement ;
 	// @FindBy(xpath="")private WebElement ;
 	// @FindBy(xpath="")private WebElement ;
@@ -181,10 +182,8 @@ public class U_MonitorLogIn extends b_baseClass {
 		return "concat('" + String.join("',\"'\",'", parts) + "')";
 	}
 
-
-	
-	public void checkAlarmDisplayedOnMonitors(WebDriver driver, String branchName, String St01M1, List<String> createdAlarmTitles)
-			throws Throwable {
+	public void checkAlarmDisplayedOnMonitors(WebDriver driver, String branchName, String St01M1,
+			List<String> createdAlarmTitles) throws Throwable {
 //		String parentWindow = driver.getWindowHandle();
 
 		Actions act = new Actions(driver);
@@ -228,20 +227,16 @@ public class U_MonitorLogIn extends b_baseClass {
 		act.sendKeys(password1).perform();
 		logInButton.click();
 		Thread.sleep(5000);
-		
-		
-		
-		
+
 		int nightModeCount = nightModeToggleWE.size();
-		
+
 		if (nightModeCount > 0) {
 //			System.out.println(GREEN + "Night Mode toggle is available on monitor");
 
 			nightModeToggle.click();
 			Thread.sleep(3000);
-		} 
-		
-		
+		}
+
 		int alarmCount = alarmTitle.size();
 		Thread.sleep(2000);
 
@@ -254,19 +249,42 @@ public class U_MonitorLogIn extends b_baseClass {
 
 		else {
 			System.out.println(GREEN + "Number of alarms displayed on monitor: " + alarmCount);
+//			System.out.println("alarmCount"+alarmCount);
+
 
 			// Store all alarm titles in array
 			for (int i = 0; i < alarmCount; i++) {
 
 				actualTitles[i] = alarmTitle1.getText().trim();
 				Thread.sleep(1000);
-				System.out.println("actualTitles[" + i + "] = " + actualTitles[i]);
-//		    driver.findElement(By.xpath("//span[text()=\"" + actualTitles[1] + "\"]")).click();
+				System.out.print("Alarm on monitor No-[" + i + "] = " + actualTitles[i]);
+
+//			
+
+				if (actualTitles[i].contains("BG-C")) {
+					String userResponceOnAlarm = userResponce.getText().trim();
+
+					int responseCount = Integer.parseInt(userResponceOnAlarm);
+					if (responseCount > 0) {
+						System.out.println("----->>" + GREEN + GREEN + "User responded Yes to alarm.");
+
+					} else {
+
+						System.out.println("----->>" + RED + RED + "User did not respond Yes to alarm.");
+					}
+
+				}
+				
+				else 
+				{
+					System.out.println();
+				}
+
 				Thread.sleep(2000);
 				cloeseAlarm.click();
 				Thread.sleep(2000);
 				yesCloseAlarm.click();
-				Thread.sleep(2000);
+				Thread.sleep(4000);
 
 			}
 			System.out.println();
@@ -282,42 +300,32 @@ public class U_MonitorLogIn extends b_baseClass {
 				}
 			}
 		}
-		
-		
+
 		Thread.sleep(1000);
 		driver.navigate().refresh();
 		Thread.sleep(4000);
-		
-		
+
 		if (nightModeCount > 0) {
 //			System.out.println(GREEN + "Night Mode toggle is available on monitor");
 
 			nightModeToggle.click();
 			Thread.sleep(3000);
-		} 
-		
+		}
+
 		setting.click();
 		Thread.sleep(2000);
 		act.moveToElement(logOut).click().perform();
 		Thread.sleep(5000);
-		
-		
+
 		if (logInButton.isDisplayed()) {
 			System.out.println(GREEN + "Monitor Logout successfully");
-		} 
-		
+		}
+
 		else if (!logInButton.isDisplayed()) {
 			System.out.println(RED + "Monitor Not Logout properly");
 		}
-	
-		
-		
-		
-
-	
 
 	}
-
 
 	public void loginToMonitors2(WebDriver driver, String branchName, String St01M1, List<String> createdAlarmTitles)
 			throws Throwable {
@@ -440,10 +448,9 @@ public class U_MonitorLogIn extends b_baseClass {
 				act.moveToElement(logOut).click().perform();
 				Thread.sleep(5000);
 				System.out.println(GREEN + "Monitor Logout successfully");
-				
+
 			}
-			
-			
+
 		}
 
 	}

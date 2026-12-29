@@ -324,6 +324,8 @@ public class A_testClassCreate extends b_baseClass {
 				manualAlarmByEscResourceMs, testAlarm_OneTime_Attribute
 
 		);
+		
+		List <String> chatAlarmName = Arrays.asList( AlarmNameForChatOlddApi,AlarmNameForChatNewdApi,apiAlarmNameForEsclationAlarm);
 
 		mlogin.checkAlarmDisplayedOnMonitors(driver,  branchName,  St01M1, createdAlarmTitles);
 

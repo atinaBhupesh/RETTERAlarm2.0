@@ -28,7 +28,11 @@
 				<include name="sendMessageToChatGroupCreatedByAlarmLoop" />
 				<include name="sendMessageToChatGroupCreatedByFireFighter" />
 				
-				
+				<include name="createCalendarEventByAttribute" />
+				<include name="createCalendarEventByResource" />
+				<include name="createCalendarEventByFireFughterMS" />
+				<include name="createCalendarEventByStationsMS" />
+
 				
 				
 				<include name="createAlarmChecklists" />

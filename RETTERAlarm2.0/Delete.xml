@@ -8,11 +8,7 @@
 
 			<methods>
 			
-			
-		<include name="deleteAvailabilityRequestFromHistory" />
-				<include name="deleteAvailabilityRequestFromList" />
-				<include name="deleteAvailabilityRequestFromHistoryBhupesh" />
-			
+	<include name="deleteAvailabilityRequestFromHistory" />
 			</methods>
 
 

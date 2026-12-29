@@ -1,32 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
     <line>
-      <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
+      <![CDATA[Well come to RETTERAlarm Testing branch]]>
     </line>
     <line>
-      <![CDATA[Logged in user-bhupesh+live_bhdeptuser@atinatechnology.in]]>
-    </line>
-    <line>
-      <![CDATA[The process of deleting the Availability Request from History has started.]]>
-    </line>
-    <line>
-      <![CDATA[The process of deleting the Availability Request from History is complete.]]>
-    </line>
-    <line>
-      <![CDATA[ ]]>
-    </line>
-    <line>
-      <![CDATA[The process of deleting the Availability Request from List has started.]]>
-    </line>
-    <line>
-      <![CDATA[The process of deleting the Availability Request from List is complete.]]>
-    </line>
-    <line>
-      <![CDATA[ ]]>
-    </line>
-    <line>
-      <![CDATA[The process of deleting the Availability Request from History has started.]]>
+      <![CDATA[Logged in user-bhupesh+test_deptuser@atinatechnology.in]]>
     </line>
     <line>
       <![CDATA[ ]]>
@@ -44,131 +23,86 @@
       <![CDATA[Good to see you again.]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-12-18T15:06:15 IST" name="delete" finished-at="2026-12-18T15:09:10 IST" duration-ms="175523">
+  <suite started-at="2026-12-29T16:50:48 IST" name="Suite" finished-at="2026-12-29T16:52:34 IST" duration-ms="106656">
     <groups>
     </groups>
-    <test started-at="2026-12-18T15:06:15 IST" name="Test" finished-at="2026-12-18T15:09:10 IST" duration-ms="175523">
-      <class name="function.A_testClassDelete">
-        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:06 IST" name="BeforeSuite" finished-at="2026-12-18T15:06:15 IST" duration-ms="8367" status="PASS">
+    <test started-at="2026-12-29T16:50:48 IST" name="Test" finished-at="2026-12-29T16:52:34 IST" duration-ms="106656">
+      <class name="function.A_testClassCreate">
+        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:50:42 IST" name="BeforeSuite" finished-at="2026-12-29T16:50:48 IST" duration-ms="5713" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[Well come to RETTERAlarm Live branch-Bhupesh Department]]>
+              <![CDATA[Well come to RETTERAlarm Testing branch]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeSuite -->
-        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:15 IST" name="BeforeTest" finished-at="2026-12-18T15:06:24 IST" duration-ms="8874" status="PASS">
+        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:50:48 IST" name="BeforeTest" finished-at="2026-12-29T16:50:57 IST" duration-ms="8922" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[Logged in user-bhupesh+live_bhdeptuser@atinatechnology.in]]>
+              <![CDATA[Logged in user-bhupesh+test_deptuser@atinatechnology.in]]>
             </line>
           </reporter-output>
         </test-method> <!-- BeforeTest -->
-        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:24 IST" name="createObject" finished-at="2026-12-18T15:06:24 IST" duration-ms="8" status="PASS">
+        <test-method is-config="true" signature="createObject()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:50:57 IST" name="createObject" finished-at="2026-12-29T16:50:57 IST" duration-ms="8" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createObject -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:24 IST" name="backToHomePage" finished-at="2026-12-18T15:06:29 IST" duration-ms="5222" status="PASS">
+        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:50:57 IST" name="backToHomePage" finished-at="2026-12-29T16:50:58 IST" duration-ms="1775" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- backToHomePage -->
-        <test-method signature="deleteAvailabilityRequestFromHistory()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:29 IST" name="deleteAvailabilityRequestFromHistory" finished-at="2026-12-18T15:06:55 IST" duration-ms="25740" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[The process of deleting the Availability Request from History has started.]]>
-            </line>
-            <line>
-              <![CDATA[The process of deleting the Availability Request from History is complete.]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- deleteAvailabilityRequestFromHistory -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:06:55 IST" name="backToHomePage2" finished-at="2026-12-18T15:07:02 IST" duration-ms="7199" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=deleteAvailabilityRequestFromHistory status=SUCCESS method=A_testClassDelete.deleteAvailabilityRequestFromHistory()[pri:0, instance:function.A_testClassDelete@478190fc] output=The process of deleting the Availability Request from History has started.]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-            <line>
-              <![CDATA[ ]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:07:02 IST" name="backToHomePage" finished-at="2026-12-18T15:07:07 IST" duration-ms="5559" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- backToHomePage -->
-        <test-method signature="deleteAvailabilityRequestFromList()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:07:07 IST" name="deleteAvailabilityRequestFromList" finished-at="2026-12-18T15:07:29 IST" duration-ms="22015" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[The process of deleting the Availability Request from List has started.]]>
-            </line>
-            <line>
-              <![CDATA[The process of deleting the Availability Request from List is complete.]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- deleteAvailabilityRequestFromList -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:07:29 IST" name="backToHomePage2" finished-at="2026-12-18T15:07:37 IST" duration-ms="7285" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=deleteAvailabilityRequestFromList status=SUCCESS method=A_testClassDelete.deleteAvailabilityRequestFromList()[pri:0, instance:function.A_testClassDelete@478190fc] output=The process of deleting the Availability Request from List has started.]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-            <line>
-              <![CDATA[ ]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="backToHomePage()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:07:37 IST" name="backToHomePage" finished-at="2026-12-18T15:07:42 IST" duration-ms="5248" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- backToHomePage -->
-        <test-method signature="deleteAvailabilityRequestFromHistoryBhupesh()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:07:42 IST" name="deleteAvailabilityRequestFromHistoryBhupesh" finished-at="2026-12-18T15:08:59 IST" duration-ms="76757" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchElementException">
+        <test-method signature="checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:50:58 IST" name="checkAlarmDisplayedOnMonitors" finished-at="2026-12-29T16:52:19 IST" duration-ms="80776" status="FAIL">
+          <exception class="org.openqa.selenium.json.JsonException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"(//i[@class="fa fa-trash-o"])[1]"}
-  (Session info: chrome=159.0.8154.59)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[java.lang.reflect.InvocationTargetException
 Build info: version: '4.17.0', revision: 'e52b1be057*'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [5d6e5f2ec89265cae5fe39cc8a2737f6, findElement {value=(//i[@class="fa fa-trash-o"])[1], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49372}, goog:processID: 26640, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49372/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5d6e5f2ec89265cae5fe39cc8a2737f6]]>
+Command: [82134122c95ed2c2ef0f001afdff6a38, actions {actions=[org.openqa.selenium.interactions.Sequence@507d64aa]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61443}, goog:processID: 17596, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61443/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82134122c95ed2c2ef0f001afdff6a38]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//i[@class="fa fa-trash-o"])[1]"}
-  (Session info: chrome=159.0.8154.59)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[org.openqa.selenium.json.JsonException: java.lang.reflect.InvocationTargetException
 Build info: version: '4.17.0', revision: 'e52b1be057*'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [5d6e5f2ec89265cae5fe39cc8a2737f6, findElement {value=(//i[@class="fa fa-trash-o"])[1], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49372}, goog:processID: 26640, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49372/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5d6e5f2ec89265cae5fe39cc8a2737f6
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+Command: [82134122c95ed2c2ef0f001afdff6a38, actions {actions=[org.openqa.selenium.interactions.Sequence@507d64aa]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61443}, goog:processID: 17596, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61443/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82134122c95ed2c2ef0f001afdff6a38
+at org.openqa.selenium.json.JsonOutput.convertUsingMethod(JsonOutput.java:520)
+at org.openqa.selenium.json.JsonOutput.lambda$new$16(JsonOutput.java:182)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:409)
+at org.openqa.selenium.json.JsonOutput.lambda$new$22(JsonOutput.java:204)
+at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+at org.openqa.selenium.json.JsonOutput.lambda$new$23(JsonOutput.java:204)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:409)
+at org.openqa.selenium.json.JsonOutput.lambda$new$24(JsonOutput.java:222)
+at java.base/java.util.ImmutableCollections$Map1.forEach(ImmutableCollections.java:1401)
+at org.openqa.selenium.json.JsonOutput.lambda$new$25(JsonOutput.java:217)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:409)
+at org.openqa.selenium.json.JsonOutput.write(JsonOutput.java:400)
+at org.openqa.selenium.json.Json.toJson(Json.java:133)
+at org.openqa.selenium.json.Json.toJson(Json.java:119)
+at org.openqa.selenium.remote.codec.AbstractHttpCommandCodec.encode(AbstractHttpCommandCodec.java:245)
+at org.openqa.selenium.remote.codec.AbstractHttpCommandCodec.encode(AbstractHttpCommandCodec.java:111)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:178)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
-at function.S_AvailabilityRequest.deleteAvailabilityRequestFromHistoryBhupesh(S_AvailabilityRequest.java:687)
-at function.A_testClassDelete.deleteAvailabilityRequestFromHistoryBhupesh(A_testClassDelete.java:179)
+at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:605)
+at org.openqa.selenium.interactions.Actions$BuiltAction.perform(Actions.java:603)
+at org.openqa.selenium.interactions.Actions.perform(Actions.java:568)
+at function.U_MonitorLogIn.checkAlarmDisplayedOnMonitors(U_MonitorLogIn.java:349)
+at function.A_testClassCreate.checkAlarmDisplayedOnMonitors(A_testClassCreate.java:330)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -195,20 +129,61 @@ at org.testng.TestNG.run(TestNG.java:1101)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Suppressed: org.openqa.selenium.json.JsonException: Attempting to close incomplete json stream
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: driver.version: RemoteWebDriver
+at org.openqa.selenium.json.JsonOutput.close(JsonOutput.java:431)
+at org.openqa.selenium.json.Json.toJson(Json.java:131)
+... 38 more
+Caused by: java.lang.reflect.InvocationTargetException
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:119)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.openqa.selenium.json.JsonOutput.convertUsingMethod(JsonOutput.java:516)
+... 59 more
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()="Logout"]"}
+  (Session info: chrome=159.0.8154.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82134122c95ed2c2ef0f001afdff6a38, findElement {value=//a[text()="Logout"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61443}, goog:processID: 17596, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61443/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82134122c95ed2c2ef0f001afdff6a38
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy22.getWrappedElement(Unknown Source)
+at org.openqa.selenium.interactions.PointerInput$Origin.asArg(PointerInput.java:259)
+at org.openqa.selenium.interactions.PointerInput$Move.encode(PointerInput.java:208)
+at org.openqa.selenium.interactions.Sequence.encode(Sequence.java:72)
+at org.openqa.selenium.interactions.Sequence.toJson(Sequence.java:81)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+... 61 more
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          </exception> <!-- org.openqa.selenium.json.JsonException -->
           <reporter-output>
-            <line>
-              <![CDATA[The process of deleting the Availability Request from History has started.]]>
-            </line>
           </reporter-output>
-        </test-method> <!-- deleteAvailabilityRequestFromHistoryBhupesh -->
-        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:08:59 IST" name="backToHomePage2" finished-at="2026-12-18T15:09:06 IST" duration-ms="7337" status="PASS">
+        </test-method> <!-- checkAlarmDisplayedOnMonitors -->
+        <test-method is-config="true" signature="backToHomePage2(org.testng.ITestResult)[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:52:19 IST" name="backToHomePage2" finished-at="2026-12-29T16:52:31 IST" duration-ms="11426" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=deleteAvailabilityRequestFromHistoryBhupesh status=FAILURE method=A_testClassDelete.deleteAvailabilityRequestFromHistoryBhupesh()[pri:0, instance:function.A_testClassDelete@478190fc] output=The process of deleting the Availability Request from History has started.]]]>
+                <![CDATA[[TestResult name=checkAlarmDisplayedOnMonitors status=FAILURE method=A_testClassCreate.checkAlarmDisplayedOnMonitors()[pri:0, instance:function.A_testClassCreate@4218d6a3] output={null}]]]>
               </value>
             </param>
           </params>
@@ -218,21 +193,21 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             </line>
           </reporter-output>
         </test-method> <!-- backToHomePage2 -->
-        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:09:06 IST" name="logOut" finished-at="2026-12-18T15:09:10 IST" duration-ms="3949" status="PASS">
+        <test-method is-config="true" signature="logOut()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:52:31 IST" name="logOut" finished-at="2026-12-29T16:52:34 IST" duration-ms="3723" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logout sucessfully.]]>
             </line>
           </reporter-output>
         </test-method> <!-- logOut -->
-        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:09:10 IST" name="AfterTest" finished-at="2026-12-18T15:09:10 IST" duration-ms="276" status="PASS">
+        <test-method is-config="true" signature="AfterTest()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:52:34 IST" name="AfterTest" finished-at="2026-12-29T16:52:34 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Refresh the URL before successfully closing the browser.]]>
             </line>
           </reporter-output>
         </test-method> <!-- AfterTest -->
-        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassDelete@478190fc]" started-at="2026-12-18T15:09:10 IST" name="AfterSute" finished-at="2026-12-18T15:09:29 IST" duration-ms="18729" status="PASS">
+        <test-method is-config="true" signature="AfterSute()[pri:0, instance:function.A_testClassCreate@4218d6a3]" started-at="2026-12-29T16:52:34 IST" name="AfterSute" finished-at="2026-12-29T16:52:35 IST" duration-ms="218" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser close sucessfully.]]>
@@ -242,7 +217,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             </line>
           </reporter-output>
         </test-method> <!-- AfterSute -->
-      </class> <!-- function.A_testClassDelete -->
+      </class> <!-- function.A_testClassCreate -->
     </test> <!-- Test -->
-  </suite> <!-- delete -->
+  </suite> <!-- Suite -->
 </testng-results>

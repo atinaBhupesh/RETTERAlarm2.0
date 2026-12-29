@@ -163,14 +163,9 @@ public class b_baseClass {
 	String activeAlarmObjectText;
 	String activeAlarmAnnotationText;
 	String newAttribute;
-	
+
 	String oldCloedAlarmName;
 	String NewClosedAlarmName;
-	
-	
-	
-	
-	
 
 	String infoDocx5MbFile;
 	String infoPdf5MbFile;
@@ -513,7 +508,7 @@ public class b_baseClass {
 //		 BGAPIAv1St01HP = sheet.getRow(81).getCell(1).getStringCellValue();
 		BGCAv1MS = sheet.getRow(81).getCell(1).getStringCellValue();
 		BGNEWApiMSHP = sheet.getRow(82).getCell(1).getStringCellValue();
-//		 BGNEWAPIMS_LP= sheet.getRow(84).getCell(1).getStringCellValue();
+//		BGNEWAPIMS_LP= sheet.getRow(84).getCell(1).getStringCellValue();
 		BGNewAPiAlarmUpdated = sheet.getRow(83).getCell(1).getStringCellValue();
 		BGNEWApiEmailtoSt01fromSt02 = sheet.getRow(84).getCell(1).getStringCellValue();
 		BGNEWAPIVehicleuser = sheet.getRow(85).getCell(1).getStringCellValue();
@@ -543,9 +538,9 @@ public class b_baseClass {
 		activeAlarmObjectText = sheet.getRow(106).getCell(1).getStringCellValue();
 		activeAlarmAnnotationText = sheet.getRow(107).getCell(1).getStringCellValue();
 		newAttribute = sheet.getRow(108).getCell(1).getStringCellValue();
-		 oldCloedAlarmName= sheet.getRow(109).getCell(1).getStringCellValue();
-		 NewClosedAlarmName= sheet.getRow(110).getCell(1).getStringCellValue();;
-		
+		oldCloedAlarmName = sheet.getRow(109).getCell(1).getStringCellValue();
+		NewClosedAlarmName = sheet.getRow(110).getCell(1).getStringCellValue();
+		;
 
 	}
 
@@ -581,7 +576,7 @@ public class b_baseClass {
 		File dest = new File("E:\\Automation _lapy\\MasterAutomationWorkSpcae\\screenshots\\" + name + ".jpg");
 		FileHandler.copy(src, dest);
 
-//	        		System.out.println("Screenshot saved for: " + name);
+//	    System.out.println("Screenshot saved for: " + name);
 
 	}
 
@@ -591,15 +586,10 @@ public class b_baseClass {
 		js.executeScript("document.body.style.transform='scale(0.8)';" + "document.body.style.transformOrigin='0 0';");
 	}
 
-	
-	
 	public void verifyConditions() {
 
-		System.out.println(RED+"Verification failed.");
+		System.out.println(RED + "Verification failed.");
 		Assert.fail(RED + "Verification failed.");
-			 
 
-	       
-	    
 	}
 }
