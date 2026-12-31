@@ -8,7 +8,10 @@
 
 			<methods>
 			
-	<include name="deleteAvailabilityRequestFromHistory" />
+	<include name="deleteAvailabilityRequestFromList" />
+	
+	
+	
 			</methods>
 
 

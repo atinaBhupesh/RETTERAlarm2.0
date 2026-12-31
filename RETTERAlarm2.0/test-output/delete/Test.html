@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>1/0/1</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Dec 25 11:50:18 IST 2026</td>
+<td>Started on:</td><td>Thu Dec 31 16:26:53 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>78 seconds (78416 ms)</td>
+<tr><td>Total time:</td><td>40 seconds (40367 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,16 +76,14 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='function.A_testClassDelete.backToHomePage()'><b>backToHomePage</b><br>Test class: function.A_testClassDelete</td>
-<td><div><pre>org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=159.0.8154.113)
+<td title='function.A_testClassDelete.backToHomePage2()'><b>backToHomePage2</b><br>Test class: function.A_testClassDelete<br>Parameters: [TestResult name=deleteAvailabilityRequestFromList status=FAILURE method=A_testClassDelete.deleteAvailabilityRequestFromList()[pri:0, instance:function.A_testClassDelete@478190fc] output=The process of deleting the Availability Request from List has started.]</td>
+<td><div><pre>org.openqa.selenium.NoSuchSessionException: invalid session id
 Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [08e8fa130cd147a1203244cc58e5ee0f, get {url=https://live.retteralarm.de/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54805}, goog:processID: 3076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54805/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 08e8fa130cd147a1203244cc58e5ee0f
+Command: [c343f5d1c22dfbc7a33e140464de97e7, get {url=https://live.retteralarm.de/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51710}, goog:processID: 11492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51710/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c343f5d1c22dfbc7a33e140464de97e7
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -96,18 +94,16 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
 	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1064)
 	at function.D_homePage.backToHomePage(D_homePage.java:41)
-	at function.A_testClassDelete.backToHomePage(A_testClassDelete.java:97)
+	at function.A_testClassDelete.backToHomePage2(A_testClassDelete.java:516)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1043535321", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1043535321'><pre>org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=159.0.8154.113)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace840109665", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace840109665'><pre>org.openqa.selenium.NoSuchSessionException: invalid session id
 Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [08e8fa130cd147a1203244cc58e5ee0f, get {url=https://live.retteralarm.de/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54805}, goog:processID: 3076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54805/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 08e8fa130cd147a1203244cc58e5ee0f
+Command: [c343f5d1c22dfbc7a33e140464de97e7, get {url=https://live.retteralarm.de/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51710}, goog:processID: 11492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51710/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c343f5d1c22dfbc7a33e140464de97e7
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
@@ -121,7 +117,7 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
 	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1064)
 	at function.D_homePage.backToHomePage(D_homePage.java:41)
-	at function.A_testClassDelete.backToHomePage(A_testClassDelete.java:97)
+	at function.A_testClassDelete.backToHomePage2(A_testClassDelete.java:516)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -129,7 +125,8 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
 	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
 	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:578)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:779)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:755)
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
 	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
@@ -165,7 +162,7 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='function.A_testClassDelete.backToHomePage2()'><b>backToHomePage2</b><br>Test class: function.A_testClassDelete</td>
+<td title='function.A_testClassDelete.AfterTest()'><b>AfterTest</b><br>Test class: function.A_testClassDelete</td>
 <td></td>
 <td>0</td>
 <td>function.A_testClassDelete@478190fc</td></tr>
@@ -174,14 +171,9 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 <td></td>
 <td>0</td>
 <td>function.A_testClassDelete@478190fc</td></tr>
-<tr>
-<td title='function.A_testClassDelete.AfterTest()'><b>AfterTest</b><br>Test class: function.A_testClassDelete</td>
-<td></td>
-<td>0</td>
-<td>function.A_testClassDelete@478190fc</td></tr>
 </table><p>
-<table width='100%' border='1' class='invocation-passed'>
-<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
 <td><b>Attribute(s)</b></td>
 <td width="30%"><b>Exception</b></td>
@@ -189,38 +181,23 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='function.A_testClassDelete.deactiveAllActiveAlarms()'><b>deactiveAllActiveAlarms</b><br>Test class: function.A_testClassDelete<br/>
-<a href="#Output-530528285" onClick='toggleBox("Output-530528285", this, "Show output", "Hide output");'>Show output</a>
+<td title='function.A_testClassDelete.deleteAvailabilityRequestFromList()'><b>deleteAvailabilityRequestFromList</b><br>Test class: function.A_testClassDelete<br/>
+<a href="#Output-1792109661" onClick='toggleBox("Output-1792109661", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-530528285" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-530528285">
-The process of deactivating all active alarms has started.<br/>
-The process of deactivating all active alarms is complete.<br/>
+<a href="#Output-1792109661" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1792109661">
+The process of deleting the Availability Request from List has started.<br/>
 </div>
 </td>
-<td></td>
-<td>55</td>
-<td>function.A_testClassDelete@478190fc</td></tr>
-</table><p>
-<table width='100%' border='1' class='invocation-skipped'>
-<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='function.A_testClassDelete.deactiveBgTestActiveAlarmsFromPlaningList()'><b>deactiveBgTestActiveAlarmsFromPlaningList</b><br>Test class: function.A_testClassDelete</td>
-<td><div><pre>org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
+<td><div><pre>org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
   (Session info: chrome=159.0.8154.113)
 Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [08e8fa130cd147a1203244cc58e5ee0f, get {url=https://live.retteralarm.de/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54805}, goog:processID: 3076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54805/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 08e8fa130cd147a1203244cc58e5ee0f
+Command: [c343f5d1c22dfbc7a33e140464de97e7, findElement {using=xpath, value=//td[@class=&quot;sorting_1&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51710}, goog:processID: 11492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51710/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c343f5d1c22dfbc7a33e140464de97e7
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -228,21 +205,26 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1064)
-	at function.D_homePage.backToHomePage(D_homePage.java:41)
-	at function.A_testClassDelete.backToHomePage(A_testClassDelete.java:97)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.getText(Unknown Source)
+	at function.S_AvailabilityRequest.deleteAvailabilityRequestFromList(S_AvailabilityRequest.java:631)
+	at function.A_testClassDelete.deleteAvailabilityRequestFromList(A_testClassDelete.java:194)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1168076863", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1168076863'><pre>org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1792109661", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1792109661'><pre>org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
   (Session info: chrome=159.0.8154.113)
 Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [08e8fa130cd147a1203244cc58e5ee0f, get {url=https://live.retteralarm.de/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54805}, goog:processID: 3076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54805/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 08e8fa130cd147a1203244cc58e5ee0f
+Command: [c343f5d1c22dfbc7a33e140464de97e7, findElement {using=xpath, value=//td[@class=&quot;sorting_1&quot;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Bhupesh\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51710}, goog:processID: 11492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51710/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c343f5d1c22dfbc7a33e140464de97e7
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
@@ -253,18 +235,19 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1064)
-	at function.D_homePage.backToHomePage(D_homePage.java:41)
-	at function.A_testClassDelete.backToHomePage(A_testClassDelete.java:97)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.getText(Unknown Source)
+	at function.S_AvailabilityRequest.deleteAvailabilityRequestFromList(S_AvailabilityRequest.java:631)
+	at function.A_testClassDelete.deleteAvailabilityRequestFromList(A_testClassDelete.java:194)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:578)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
 	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
@@ -288,7 +271,7 @@ Session ID: 08e8fa130cd147a1203244cc58e5ee0f
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>0</td>
+<td>27</td>
 <td>function.A_testClassDelete@478190fc</td></tr>
 </table><p>
 </body>

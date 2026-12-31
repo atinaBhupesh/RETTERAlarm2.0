@@ -6,11 +6,11 @@
       <class name="function.A_testClassDelete">
         <methods>
           <include name="BeforeSuite"/>
-          <include name="deactiveBgTestActiveAlarmsFromPlaningList"/>
           <include name="backToHomePage"/>
           <include name="AfterSute"/>
           <include name="backToHomePage2"/>
           <include name="BeforeTest"/>
+          <include name="deleteAvailabilityRequestFromList"/>
           <include name="logOut"/>
           <include name="AfterTest"/>
           <include name="createObject"/>

@@ -257,7 +257,7 @@ public class U_MonitorLogIn extends b_baseClass {
 
 				actualTitles[i] = alarmTitle1.getText().trim();
 				Thread.sleep(1000);
-				System.out.print("Alarm on monitor No-[" + i + "] = " + actualTitles[i]);
+				System.out.print("Alarm on monitor No-" + (i+1)+ " = " + actualTitles[i]);
 
 //			
 
@@ -266,11 +266,12 @@ public class U_MonitorLogIn extends b_baseClass {
 
 					int responseCount = Integer.parseInt(userResponceOnAlarm);
 					if (responseCount > 0) {
-						System.out.println("----->>" + GREEN + GREEN + "User responded Yes to alarm.");
+						System.out.println(" ----->>" + GREEN + GREEN + "User responded Yes to alarm.");
+						
 
 					} else {
 
-						System.out.println("----->>" + RED + RED + "User did not respond Yes to alarm.");
+						System.out.println(" ----->>" + RED + RED + "User did not respond Yes to alarm.");
 					}
 
 				}
@@ -287,6 +288,8 @@ public class U_MonitorLogIn extends b_baseClass {
 				Thread.sleep(4000);
 
 			}
+			
+			System.out.println(GREEN+GREEN+"Alarm successfully closed from the monitor.");
 			System.out.println();
 
 			String[] createdAlarms = createdAlarmTitles.toArray(new String[0]);
